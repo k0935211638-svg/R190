@@ -1,0 +1,193 @@
+IndustrialAutomation.Startup.exe' (CoreCLR: DefaultDomain): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Private.CoreLib.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\IndustrialAutomation.Startup.dll'。已載入符號。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Runtime.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'c:\program files\microsoft visual studio\2022\community\common7\ide\commonextensions\microsoft\hotreload\Microsoft.Extensions.DotNetDeltaApplier.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.IO.Pipes.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Linq.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Collections.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Console.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Threading.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Runtime.InteropServices.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Threading.Overlapped.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Security.AccessControl.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Security.Principal.Windows.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Security.Claims.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Runtime.Loader.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App\8.0.20\PresentationFramework.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Collections.Concurrent.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App\8.0.20\WindowsBase.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App\8.0.20\System.Xaml.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\IndustrialAutomation.InterfaceAdapters.dll'。已載入符號。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.ObjectModel.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\IndustrialAutomation.Presentation.dll'。已載入符號。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App\8.0.20\PresentationCore.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.ComponentModel.Primitives.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.Hosting.Abstractions.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.ComponentModel.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\IndustrialAutomation.Application.dll'。已載入符號。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App\8.0.20\DirectWriteForwarder.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Runtime.Extensions.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Diagnostics.Debug.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Runtime.CompilerServices.VisualC.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\Microsoft.Win32.Primitives.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Collections.NonGeneric.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\CommunityToolkit.Mvvm.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\PrivateAssemblies\Runtime\Microsoft.VisualStudio.Debugger.Runtime.NetCoreApp.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\netstandard.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Threading.ThreadPool.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+逐步執行: 不進入非使用者程式碼 'IndustrialAutomation.Startup.Program.<>c__DisplayClass0_0..ctor'
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Diagnostics.TraceSource.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.Hosting.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Text.RegularExpressions.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Memory.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\Microsoft.Win32.Registry.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Collections.Specialized.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Diagnostics.DiagnosticSource.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Diagnostics.Tracing.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.EnvironmentVariables.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.CommandLine.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Json.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.UserSecrets.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Binder.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.IO.FileSystem.Watcher.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Text.Json.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Text.Encoding.Extensions.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.Diagnostics.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.Diagnostics.Abstractions.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Configuration.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Debug.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.EventSource.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.EventLog.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Console.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.ConfigurationExtensions.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\IndustrialAutomation.Infrastructure.dll'。已載入符號。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\IndustrialAutomation.Domain.dll'。已載入符號。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Threading.Thread.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App\8.0.20\System.IO.Packaging.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Private.Uri.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App\8.0.20\System.Configuration.ConfigurationManager.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Xml.ReaderWriter.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Private.Xml.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Net.WebClient.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.ComponentModel.TypeConverter.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Net.Sockets.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Net.Primitives.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Application.Services.AppSettingsService: Information: 设置文件不存在，使用默认设置
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Net.Http.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Net.Security.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Security.Cryptography.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.InterfaceAdapters.ViewModels.TrunRollLaserViewModel: Information: 📊 雷射參數: 容許誤差=100, 穩定時間=0.5秒
+IndustrialAutomation.InterfaceAdapters.ViewModels.NavigationViewModel: Information: 全局狀態監控已啟動
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App\8.0.20\UIAutomationTypes.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App\8.0.20\System.Windows.Extensions.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App\8.0.20\System.Windows.Controls.Ribbon.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Diagnostics.Process.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App\8.0.20\PresentationFramework.Aero2.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App\8.0.20\zh-Hant\PresentationFramework.resources.dll'。建置的模組沒有符號。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App\8.0.20\UIAutomationProvider.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.Program: Information: 應用程式啟動 - 開始自動連線RC70...
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App\8.0.20\zh-Hant\PresentationCore.resources.dll'。建置的模組沒有符號。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App\8.0.20\PresentationFramework-SystemXml.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+System.Windows.Data Error: 40 : BindingExpression path error: 'MotorOnCommand' property not found on 'object' ''NavigationViewModel' (HashCode=1577639)'. BindingExpression:Path=MotorOnCommand; DataItem='NavigationViewModel' (HashCode=1577639); target element is 'Button' (Name=''); target property is 'Command' (type 'ICommand')
+System.Windows.Data Error: 40 : BindingExpression path error: 'ClearErrorCommand' property not found on 'object' ''NavigationViewModel' (HashCode=1577639)'. BindingExpression:Path=ClearErrorCommand; DataItem='NavigationViewModel' (HashCode=1577639); target element is 'Button' (Name=''); target property is 'Command' (type 'ICommand')
+System.Windows.Data Error: 40 : BindingExpression path error: 'MotorOffCommand' property not found on 'object' ''NavigationViewModel' (HashCode=1577639)'. BindingExpression:Path=MotorOffCommand; DataItem='NavigationViewModel' (HashCode=1577639); target element is 'Button' (Name=''); target property is 'Command' (type 'ICommand')
+System.Windows.Data Error: 40 : BindingExpression path error: 'StopProgramCommand' property not found on 'object' ''NavigationViewModel' (HashCode=1577639)'. BindingExpression:Path=StopProgramCommand; DataItem='NavigationViewModel' (HashCode=1577639); target element is 'Button' (Name=''); target property is 'Command' (type 'ICommand')
+System.Windows.Data Error: 40 : BindingExpression path error: 'HomeCommand' property not found on 'object' ''NavigationViewModel' (HashCode=1577639)'. BindingExpression:Path=HomeCommand; DataItem='NavigationViewModel' (HashCode=1577639); target element is 'Button' (Name=''); target property is 'Command' (type 'ICommand')
+System.Windows.Data Error: 40 : BindingExpression path error: 'StartTurnCommand' property not found on 'object' ''NavigationViewModel' (HashCode=1577639)'. BindingExpression:Path=StartTurnCommand; DataItem='NavigationViewModel' (HashCode=1577639); target element is 'Button' (Name=''); target property is 'Command' (type 'ICommand')
+System.Windows.Data Error: 40 : BindingExpression path error: 'EmergencyStopCommand' property not found on 'object' ''NavigationViewModel' (HashCode=1577639)'. BindingExpression:Path=EmergencyStopCommand; DataItem='NavigationViewModel' (HashCode=1577639); target element is 'Button' (Name=''); target property is 'Command' (type 'ICommand')
+System.Windows.Data Error: 40 : BindingExpression path error: 'AutoRunCommand' property not found on 'object' ''NavigationViewModel' (HashCode=1577639)'. BindingExpression:Path=AutoRunCommand; DataItem='NavigationViewModel' (HashCode=1577639); target element is 'Button' (Name=''); target property is 'Command' (type 'ICommand')
+System.Windows.Data Error: 40 : BindingExpression path error: 'LaserCheckStatusColor' property not found on 'object' ''TrunRollLaserViewModel' (HashCode=56174818)'. BindingExpression:Path=LaserCheckStatusColor; DataItem='TrunRollLaserViewModel' (HashCode=56174818); target element is 'TextBlock' (Name=''); target property is 'Foreground' (type 'Brush')
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'c:\program files\microsoft visual studio\2022\community\common7\ide\commonextensions\microsoft\xamldiagnostics\Core\x64\Microsoft.VisualStudio.DesignTools.WpfTap.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Threading.Tasks.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Runtime.Serialization.Json.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Private.DataContractSerialization.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Runtime.Serialization.Xml.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Runtime.Serialization.Primitives.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Resources.ResourceManager.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Reflection.Emit.ILGeneration.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Reflection.Emit.Lightweight.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Reflection.Primitives.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\IndustrialAutomationSystem-trunroll0129\src\IndustrialAutomation.Startup\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.IO.Ports.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Net.Requests.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Net.WebHeaderCollection.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App\8.0.20\PresentationUI.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App\8.0.20\zh-Hant\PresentationUI.resources.dll'。建置的模組沒有符號。
+IndustrialAutomation.Application.Services.BarcodeScannerService: Information: 正在连接条码扫描器: COM1
+IndustrialAutomation.Application.Services.BarcodeScannerService: Information: ✅ 条码扫描器连接成功: COM1
+IndustrialAutomation.Application.Services.BarcodeScannerService: Information: 🚀 条码扫描器读取循环已启动 (COM: COM1, BaudRate: 115200)
+IndustrialAutomation.InterfaceAdapters.Controllers.SimplePlcController: Information: 🔌 開始連接PLC: 192.168.10.102:8501
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Runtime.Intrinsics.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.InterfaceAdapters.Controllers.SimplePlcController: Information: ✅ PLC連接成功: 192.168.10.102:8501
+IndustrialAutomation.InterfaceAdapters.ViewModels.NavigationViewModel: Information: 導航至頁面: 手臂控制
+System.Windows.Data Warning: 40 : BindingExpression path error: 'CycleButtonText' property not found on 'object' ''RobotControlPageViewModel' (HashCode=18476557)'. BindingExpression:Path=CurrentContent.CycleButtonText; DataItem='NavigationViewModel' (HashCode=1577639); target element is 'Button' (Name=''); target property is 'Content' (type 'Object')
+System.Windows.Data Warning: 40 : BindingExpression path error: 'CycleButtonColor' property not found on 'object' ''RobotControlPageViewModel' (HashCode=18476557)'. BindingExpression:Path=CurrentContent.CycleButtonColor; DataItem='NavigationViewModel' (HashCode=1577639); target element is 'Button' (Name=''); target property is 'Background' (type 'Brush')
+System.Windows.Data Error: 40 : BindingExpression path error: 'ToggleAutoRunCommand' property not found on 'object' ''RobotControlPageViewModel' (HashCode=18476557)'. BindingExpression:Path=CurrentContent.ToggleAutoRunCommand; DataItem='NavigationViewModel' (HashCode=1577639); target element is 'Button' (Name=''); target property is 'Command' (type 'ICommand')
+System.Windows.Data Error: 40 : BindingExpression path error: 'BypassConveyorHandshake' property not found on 'object' ''RobotControlPageViewModel' (HashCode=18476557)'. BindingExpression:Path=CurrentContent.BypassConveyorHandshake; DataItem='NavigationViewModel' (HashCode=1577639); target element is 'CheckBox' (Name=''); target property is 'IsChecked' (type 'Nullable`1')
+IndustrialAutomation.InterfaceAdapters.ViewModels.NavigationViewModel: Information: 頁面導航完成: 手臂控制
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Diagnostics.StackTrace.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+IndustrialAutomation.Application.Services.RobotConnectionService: Information: 開始連接RC70機器人...
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Information: 開始TCP連接到 192.168.0.100:2001
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Information: TCP連接成功
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Information: ⏳ 等待 RC70 回應指令: rp,,,,,,,，期望回應: rp_ok
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Information: 📩 收到 RC70 回應: start
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Warning: ⚠️ 收到不匹配的回應，忽略: start，繼續等待: rp_ok
+IndustrialAutomation.InterfaceAdapters.ViewModels.IoControlPageViewModel: Information: 手臂連接狀態變更: 已連接
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Information: 📩 收到 RC70 回應: rp_ok X:   79.287 Y:  428.041 Z:   -5.059 U: -167.685 V:    0.000 W:    0.000 /L /0
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Information: ✅ 收到正確回應: rp_ok X:   79.287 Y:  428.041 Z:   -5.059 U: -167.685 V:    0.000 W:    0.000 /L /0 (指令: rp,,,,,,,)
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Information: ⏳ 等待 RC70 回應指令: rp,,,,,,,，期望回應: rp_ok
+IndustrialAutomation.Application.Services.RobotConnectionService: Information: RC70機器人連接成功
+IndustrialAutomation.Application.Services.RobotConnectionService: Information: 開始連接PLC (用於雷射檢平)...
+IndustrialAutomation.InterfaceAdapters.Controllers.SimplePlcController: Information: 🔌 開始連接PLC: 192.168.10.102:8501
+IndustrialAutomation.InterfaceAdapters.Controllers.SimplePlcController: Information: ✅ PLC連接成功: 192.168.10.102:8501
+IndustrialAutomation.Application.Services.RobotConnectionService: Information: ✅ PLC連接成功 (192.168.10.102:8501)
+IndustrialAutomation.Startup.Program: Information: RC70自動連線成功
+IndustrialAutomation.Startup.Program: Information: 正在自動啟動馬達...
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Information: 📩 收到 RC70 回應: rp_ok X:   79.287 Y:  428.041 Z:   -5.059 U: -167.685 V:    0.000 W:    0.000 /L /0
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Information: ✅ 收到正確回應: rp_ok X:   79.287 Y:  428.041 Z:   -5.059 U: -167.685 V:    0.000 W:    0.000 /L /0 (指令: rp,,,,,,,)
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Information: 📤 發送訊息給 RC70: requestio,,,,,,,,
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Information: 位置命令結果: IsSuccess=True, Data='rp_ok X:   79.287 Y:  428.041 Z:   -5.059 U: -167.685 V:    0.000 W:    0.000 /L /0'
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Information: ⏳ 等待 RC70 回應指令: enablemotor,,,,,,,，期望回應: enablemotor_ok
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Information: 解析成功的位置: X=79.287, Y=428.041, Z=-5.059
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Information: 📩 收到 RC70 回應: requestio_ok 5, 0, 0, 0, 0# X:   79.287 Y:  428.041 Z:   -5.053 U: -167.685 V:    0.000 W:    0.000 /L /0
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Warning: ⚠️ 收到不匹配的回應，忽略: requestio_ok 5, 0, 0, 0, 0# X:   79.287 Y:  428.041 Z:   -5.053 U: -167.685 V:    0.000 W:    0.000 /L /0，繼續等待: enablemotor_ok
+IndustrialAutomation.InterfaceAdapters.ViewModels.NavigationViewModel: Information: 導航至頁面: IO控制
+System.Windows.Data Error: 40 : BindingExpression path error: 'ToggleConnectionCommand' property not found on 'object' ''IoControlPageViewModel' (HashCode=25056856)'. BindingExpression:Path=CurrentContent.ToggleConnectionCommand; DataItem='NavigationViewModel' (HashCode=1577639); target element is 'Button' (Name=''); target property is 'Command' (type 'ICommand')
+System.Windows.Data Warning: 40 : BindingExpression path error: 'CycleButtonText' property not found on 'object' ''IoControlPageViewModel' (HashCode=25056856)'. BindingExpression:Path=CurrentContent.CycleButtonText; DataItem='NavigationViewModel' (HashCode=1577639); target element is 'Button' (Name=''); target property is 'Content' (type 'Object')
+System.Windows.Data Warning: 40 : BindingExpression path error: 'CycleButtonColor' property not found on 'object' ''IoControlPageViewModel' (HashCode=25056856)'. BindingExpression:Path=CurrentContent.CycleButtonColor; DataItem='NavigationViewModel' (HashCode=1577639); target element is 'Button' (Name=''); target property is 'Background' (type 'Brush')
+System.Windows.Data Error: 40 : BindingExpression path error: 'ToggleAutoRunCommand' property not found on 'object' ''IoControlPageViewModel' (HashCode=25056856)'. BindingExpression:Path=CurrentContent.ToggleAutoRunCommand; DataItem='NavigationViewModel' (HashCode=1577639); target element is 'Button' (Name=''); target property is 'Command' (type 'ICommand')
+System.Windows.Data Error: 40 : BindingExpression path error: 'BypassConveyorHandshake' property not found on 'object' ''IoControlPageViewModel' (HashCode=25056856)'. BindingExpression:Path=CurrentContent.BypassConveyorHandshake; DataItem='NavigationViewModel' (HashCode=1577639); target element is 'CheckBox' (Name=''); target property is 'IsChecked' (type 'Nullable`1')
+IndustrialAutomation.InterfaceAdapters.ViewModels.NavigationViewModel: Information: 頁面導航完成: IO控制
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Information: 📩 收到 RC70 訊息: enablemotor_okMotors enabled
+IndustrialAutomation.Application.Services.RobotConnectionService: Warning: IO 狀態回應格式不正確: enablemotor_okMotors enabled
+IndustrialAutomation.InterfaceAdapters.ViewModels.NavigationViewModel: Information: 導航至頁面: 手臂控制
+System.Windows.Data Warning: 40 : BindingExpression path error: 'CycleButtonText' property not found on 'object' ''RobotControlPageViewModel' (HashCode=49541661)'. BindingExpression:Path=CurrentContent.CycleButtonText; DataItem='NavigationViewModel' (HashCode=1577639); target element is 'Button' (Name=''); target property is 'Content' (type 'Object')
+System.Windows.Data Warning: 40 : BindingExpression path error: 'CycleButtonColor' property not found on 'object' ''RobotControlPageViewModel' (HashCode=49541661)'. BindingExpression:Path=CurrentContent.CycleButtonColor; DataItem='NavigationViewModel' (HashCode=1577639); target element is 'Button' (Name=''); target property is 'Background' (type 'Brush')
+System.Windows.Data Error: 40 : BindingExpression path error: 'ToggleAutoRunCommand' property not found on 'object' ''RobotControlPageViewModel' (HashCode=49541661)'. BindingExpression:Path=CurrentContent.ToggleAutoRunCommand; DataItem='NavigationViewModel' (HashCode=1577639); target element is 'Button' (Name=''); target property is 'Command' (type 'ICommand')
+System.Windows.Data Error: 40 : BindingExpression path error: 'BypassConveyorHandshake' property not found on 'object' ''RobotControlPageViewModel' (HashCode=49541661)'. BindingExpression:Path=CurrentContent.BypassConveyorHandshake; DataItem='NavigationViewModel' (HashCode=1577639); target element is 'CheckBox' (Name=''); target property is 'IsChecked' (type 'Nullable`1')
+IndustrialAutomation.InterfaceAdapters.ViewModels.NavigationViewModel: Information: 頁面導航完成: 手臂控制
+IndustrialAutomation.Startup.exe' (CoreCLR: clrhost): 已載入 'C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.20\System.Runtime.Serialization.Formatters.dll'。已略過載入符號。模組已最佳化，並已啟用 [Just My Code] 偵錯工具選項。
+於 System.OperationCanceledException 擲回例外狀況: 'System.Private.CoreLib.dll'
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Warning: 讀取回應超時 (5秒): enablemotor,,,,,,,
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Warning: TCP連接無效，嘗試重新連接
+IndustrialAutomation.Startup.Program: Warning: 馬達啟動失敗: 讀取回應超時
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Information: 位置命令結果: IsSuccess=False, Data=''
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Warning: TCP連接無效，嘗試重新連接
+IndustrialAutomation.Application.Services.RobotConnectionService: Warning: 發送 requestsio 命令失敗: TCP連接無效
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Information: 位置命令結果: IsSuccess=False, Data=''
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Warning: 位置命令失敗: TCP連接無效
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Warning: 位置命令失敗: TCP連接無效
+IndustrialAutomation.Infrastructure.Controllers.EpsonRC70TcpController: Warning: TCP連接無效，嘗試重新連接
+IndustrialAutomation.InterfaceAdapters.ViewModels.IoControlPageViewModel: Information: 手臂連接狀態變更: 已斷開
+於 System.Threading.Tasks.TaskCanceledException 擲回例外狀況: 'System.Private.CoreLib.dll'

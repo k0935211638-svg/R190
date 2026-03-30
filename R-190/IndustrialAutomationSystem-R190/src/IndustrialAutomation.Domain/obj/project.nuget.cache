@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "CbPBorLQDig=",
+  "success": true,
+  "projectFilePath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Domain\\IndustrialAutomation.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\jasonlee\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.23\\microsoft.windowsdesktop.app.ref.8.0.23.nupkg.sha512",
+    "C:\\Users\\jasonlee\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.23\\microsoft.netcore.app.ref.8.0.23.nupkg.sha512",
+    "C:\\Users\\jasonlee\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.23\\microsoft.aspnetcore.app.ref.8.0.23.nupkg.sha512"
+  ],
+  "logs": []
+}

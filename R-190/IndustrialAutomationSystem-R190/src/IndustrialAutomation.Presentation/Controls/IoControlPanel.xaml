@@ -1,0 +1,338 @@
+<UserControl x:Class="IndustrialAutomation.Presentation.Controls.IoControlPanel"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:converters="clr-namespace:IndustrialAutomation.Presentation.Converters"
+             mc:Ignorable="d" 
+             d:DesignHeight="600" d:DesignWidth="400">
+    
+    <UserControl.Resources>
+        <!-- 轉換器 -->
+        <converters:BoolToOnOffConverter x:Key="BoolToOnOffConverter"/>
+        <converters:BoolToConnectionColorConverter x:Key="BoolToConnectionColorConverter"/>
+        <converters:BoolToConnectionBackgroundConverter x:Key="BoolToConnectionBackgroundConverter"/>
+        <converters:InverseBoolConverter x:Key="InverseBoolConverter"/>
+        
+        <!-- 按鈕樣式 -->
+        <Style x:Key="PrimaryButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="#FF2196F3"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Padding" Value="15,8"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="MinWidth" Value="100"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" 
+                               CornerRadius="4" 
+                               BorderBrush="{TemplateBinding BorderBrush}" 
+                               BorderThickness="{TemplateBinding BorderThickness}">
+                            <ContentPresenter HorizontalAlignment="Center" 
+                                            VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter Property="Background" Value="#FF1976D2"/>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter Property="Background" Value="#FF1565C0"/>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter Property="Background" Value="#FFCCCCCC"/>
+                                <Setter Property="Foreground" Value="#FF888888"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        
+        <Style x:Key="SecondaryButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="#FFEEEEEE"/>
+            <Setter Property="Foreground" Value="#FF333333"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="BorderBrush" Value="#FFCCCCCC"/>
+            <Setter Property="Padding" Value="15,8"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="MinWidth" Value="100"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" 
+                               CornerRadius="4" 
+                               BorderBrush="{TemplateBinding BorderBrush}" 
+                               BorderThickness="{TemplateBinding BorderThickness}">
+                            <ContentPresenter HorizontalAlignment="Center" 
+                                            VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter Property="Background" Value="#FFE0E0E0"/>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter Property="Background" Value="#FFDDDDDD"/>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter Property="Background" Value="#FFCCCCCC"/>
+                                <Setter Property="Foreground" Value="#FF888888"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <!-- 圓點按鈕樣式 -->
+        <Style x:Key="CircularToggleButtonStyle" TargetType="ToggleButton">
+            <Setter Property="Width" Value="60"/>
+            <Setter Property="Height" Value="60"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ToggleButton">
+                        <Grid>
+                            <Ellipse x:Name="CircleBackground" 
+                                   Fill="#FFEEEEEE" 
+                                   Stroke="#FFCCCCCC" 
+                                   StrokeThickness="2"/>
+                            <Ellipse x:Name="CircleIndicator" 
+                                   Width="40" 
+                                   Height="40" 
+                                   Fill="#FF666666"
+                                   HorizontalAlignment="Center" 
+                                   VerticalAlignment="Center"/>
+                            <ContentPresenter HorizontalAlignment="Center" 
+                                            VerticalAlignment="Center"/>
+                        </Grid>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsChecked" Value="True">
+                                <Setter TargetName="CircleIndicator" Property="Fill" Value="#FF00AA00"/>
+                                <Setter TargetName="CircleBackground" Property="Fill" Value="#FFDDFFDD"/>
+                                <Setter TargetName="CircleBackground" Property="Stroke" Value="#FF00AA00"/>
+                            </Trigger>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="CircleBackground" Property="Fill" Value="#FFF0F0F0"/>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter TargetName="CircleBackground" Property="Fill" Value="#FFE0E0E0"/>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter TargetName="CircleIndicator" Property="Fill" Value="#FFAAAAAA"/>
+                                <Setter TargetName="CircleBackground" Property="Fill" Value="#FFCCCCCC"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- DI狀態指示器樣式 -->
+        <Style x:Key="DiIndicatorStyle" TargetType="Ellipse">
+            <Setter Property="Width" Value="20"/>
+            <Setter Property="Height" Value="20"/>
+            <Setter Property="Fill" Value="#FFCCCCCC"/>
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding}" Value="True">
+                    <Setter Property="Fill" Value="#FFFF6600"/>
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+
+        <!-- IO項目樣式 -->
+        <Style x:Key="IoItemContainerStyle" TargetType="Border">
+            <Setter Property="Background" Value="#FFF8F8F8"/>
+            <Setter Property="BorderBrush" Value="#FFDDDDDD"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="CornerRadius" Value="8"/>
+            <Setter Property="Padding" Value="15"/>
+            <Setter Property="Margin" Value="5"/>
+        </Style>
+    </UserControl.Resources>
+
+    <Grid Background="#FFFAFAFA">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- 標題區域 -->
+        <Border Grid.Row="0" Background="#FF2196F3" CornerRadius="8,8,0,0" Margin="10,10,10,0">
+            <StackPanel Orientation="Horizontal" Margin="15,10">
+                <TextBlock Text="🔌" FontSize="20" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                <TextBlock Text="IO 控制面板" 
+                          FontSize="18" 
+                          FontWeight="Bold" 
+                          Foreground="White" 
+                          VerticalAlignment="Center"/>
+            </StackPanel>
+        </Border>
+
+        <!-- 連接狀態 -->
+        <Border Grid.Row="0" 
+                Background="{Binding IsConnected, Converter={StaticResource BoolToConnectionBackgroundConverter}}"
+                CornerRadius="0,0,8,8" 
+                Margin="10,0,10,5"
+                HorizontalAlignment="Right"
+                VerticalAlignment="Bottom">
+            <StackPanel Orientation="Horizontal" Margin="10,5">
+                <Ellipse Width="8" Height="8" 
+                        Fill="{Binding IsConnected, Converter={StaticResource BoolToConnectionColorConverter}}" 
+                        VerticalAlignment="Center" Margin="0,0,5,0"/>
+                <TextBlock Text="{Binding ConnectionStatus}" 
+                          FontSize="12" 
+                          Foreground="White" 
+                          VerticalAlignment="Center"/>
+            </StackPanel>
+        </Border>
+
+        <!-- IO控制區域 -->
+        <Grid Grid.Row="1" Margin="10">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="2"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            
+            <!-- 左側：DO控制區域 -->
+            <Border Grid.Column="0" Background="#FFF8F8F8" BorderBrush="#FFDDDDDD" BorderThickness="1" CornerRadius="8" Padding="10">
+                <StackPanel>
+                    <!-- DO區域標題 -->
+                    <Border Background="#FF4CAF50" CornerRadius="6" Padding="10,8" Margin="0,0,0,10">
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                            <TextBlock Text="🔴" FontSize="16" Margin="0,0,8,0" VerticalAlignment="Center"/>
+                            <TextBlock Text="數位輸出 (DO)" FontSize="16" FontWeight="Bold" Foreground="White" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Border>
+                    
+                    <!-- DO通道列表 -->
+                    <ScrollViewer VerticalScrollBarVisibility="Auto" MaxHeight="400">
+                        <ItemsControl ItemsSource="{Binding IoChannels}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Border Background="White" BorderBrush="#FFEEEEEE" BorderThickness="1" CornerRadius="6" Margin="0,0,0,8" Padding="12">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="Auto"/>
+                                                <ColumnDefinition Width="*"/>
+                                                <ColumnDefinition Width="Auto"/>
+                                            </Grid.ColumnDefinitions>
+                                            
+                                            <!-- DO按鈕 -->
+                                            <ToggleButton Grid.Column="0" 
+                                                        Style="{StaticResource CircularToggleButtonStyle}"
+                                                        IsChecked="{Binding DoValue, Mode=TwoWay}"
+                                                        Command="{Binding DataContext.ToggleDoCommand, 
+                                                                 RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                        CommandParameter="{Binding}"
+                                                        IsEnabled="{Binding DataContext.IsConnected, 
+                                                                   RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                        Width="50" Height="50" Margin="0,0,12,0">
+                                                <TextBlock Text="{Binding DoAddress}" FontSize="12" FontWeight="Bold"/>
+                                            </ToggleButton>
+                                            
+                                            <!-- 通道信息 -->
+                                            <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                                                <TextBlock Text="{Binding Name}" FontSize="13" FontWeight="SemiBold" Foreground="#FF333333"/>
+                                                <TextBlock Text="{Binding Description}" FontSize="11" Foreground="#FF666666" TextWrapping="Wrap" Margin="0,2,0,0"/>
+                                                <TextBlock Text="{Binding DoValue, Converter={StaticResource BoolToOnOffConverter}}" 
+                                                          FontSize="10" FontWeight="SemiBold" 
+                                                          Foreground="{Binding DoValue, Converter={StaticResource BoolToConnectionColorConverter}}" 
+                                                          Margin="0,4,0,0"/>
+                                            </StackPanel>
+                                            
+                                            <!-- 圖示 -->
+                                            <TextBlock Grid.Column="2" Text="{Binding Icon}" FontSize="20" VerticalAlignment="Center"/>
+                                        </Grid>
+                                    </Border>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </ScrollViewer>
+                </StackPanel>
+            </Border>
+            
+            <!-- 中間分隔線 -->
+            <Rectangle Grid.Column="1" Fill="#FFDDDDDD" Margin="0,20"/>
+            
+            <!-- 右側：DI監控區域 -->
+            <Border Grid.Column="2" Background="#FFF8F8F8" BorderBrush="#FFDDDDDD" BorderThickness="1" CornerRadius="8" Padding="10">
+                <StackPanel>
+                    <!-- DI區域標題 -->
+                    <Border Background="#FF2196F3" CornerRadius="6" Padding="10,8" Margin="0,0,0,10">
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                            <TextBlock Text="🟢" FontSize="16" Margin="0,0,8,0" VerticalAlignment="Center"/>
+                            <TextBlock Text="數位輸入 (DI)" FontSize="16" FontWeight="Bold" Foreground="White" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Border>
+                    
+                    <!-- DI通道列表 -->
+                    <ScrollViewer VerticalScrollBarVisibility="Auto" MaxHeight="400">
+                        <ItemsControl ItemsSource="{Binding IoChannels}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Border Background="White" BorderBrush="#FFEEEEEE" BorderThickness="1" CornerRadius="6" Margin="0,0,0,8" Padding="12">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="Auto"/>
+                                                <ColumnDefinition Width="*"/>
+                                                <ColumnDefinition Width="Auto"/>
+                                            </Grid.ColumnDefinitions>
+                                            
+                                            <!-- DI狀態指示器 -->
+                                            <Border Grid.Column="0" Background="#FFF0F0F0" CornerRadius="25" 
+                                                   Width="50" Height="50" Margin="0,0,12,0">
+                                                <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                                                    <Ellipse Style="{StaticResource DiIndicatorStyle}"
+                                                            DataContext="{Binding DiValue}" 
+                                                            Width="24" Height="24"/>
+                                                    <TextBlock Text="{Binding DiAddress}" FontSize="10" FontWeight="Bold" 
+                                                              Margin="0,2,0,0" HorizontalAlignment="Center"/>
+                                                </StackPanel>
+                                            </Border>
+                                            
+                                            <!-- 通道信息 -->
+                                            <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                                                <TextBlock Text="{Binding Name}" FontSize="13" FontWeight="SemiBold" Foreground="#FF333333"/>
+                                                <TextBlock Text="{Binding Description}" FontSize="11" Foreground="#FF666666" TextWrapping="Wrap" Margin="0,2,0,0"/>
+                                                <TextBlock Text="{Binding DiValue, Converter={StaticResource BoolToOnOffConverter}}" 
+                                                          FontSize="10" FontWeight="SemiBold" 
+                                                          Foreground="{Binding DiValue, Converter={StaticResource BoolToConnectionColorConverter}}" 
+                                                          Margin="0,4,0,0"/>
+                                            </StackPanel>
+                                            
+                                            <!-- 圖示 -->
+                                            <TextBlock Grid.Column="2" Text="{Binding Icon}" FontSize="20" VerticalAlignment="Center"/>
+                                        </Grid>
+                                    </Border>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </ScrollViewer>
+                </StackPanel>
+            </Border>
+        </Grid>
+
+        <!-- 控制按鈕區域 -->
+        <Border Grid.Row="2" Background="#FFF0F0F0" CornerRadius="0,0,8,8" Margin="10,0,10,10">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="15,10">
+                <Button Content="連接PLC" 
+                       Command="{Binding ConnectCommand}"
+                       IsEnabled="{Binding IsConnected, Converter={StaticResource InverseBoolConverter}}"
+                       Style="{StaticResource PrimaryButtonStyle}" 
+                       Margin="0,0,10,0"/>
+                
+                <Button Content="斷開連接" 
+                       Command="{Binding DisconnectCommand}"
+                       IsEnabled="{Binding IsConnected}"
+                       Style="{StaticResource SecondaryButtonStyle}" 
+                       Margin="0,0,10,0"/>
+                
+                <Button Content="刷新狀態" 
+                       Command="{Binding RefreshCommand}"
+                       IsEnabled="{Binding IsConnected}"
+                       Style="{StaticResource SecondaryButtonStyle}"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</UserControl>

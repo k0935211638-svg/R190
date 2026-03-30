@@ -1,0 +1,291 @@
+【檔名】GOGORO_3A_1080P_Arraying_站_RC程式說明_詳細版.txt
+【版本】v2.0（詳細擴充版）
+【作者】（ChatGPT 依現有程式整理）
+【目的】提供現場工程、軟體對接、維護人員一份可落地的 SPEL/RC 程式說明，涵蓋：通訊協定、主流程、指令行為、錯誤處理、
+       安全策略、典型裝配流程（Probetest）、測試與驗收清單。
+
+================================================================
+一、系統總覽（概念）
+================================================================
+1) 系統構成
+   - 機器人控制器（Epson RC 系列）
+   - 上位機（工控機/PLC/PC）透過 TCP 與控制器通訊
+   - 現場周邊：吸嘴/夾具/外部馬達（以 DO 控制，如 Motor1）、感測點（DI/Hit）等
+
+2) 主要通訊埠
+   - #202：主通訊（上位機 ↔ 機器人指令）
+   - #201：IO 通訊（PLC/周邊 ↔ 機器人），由 iothread 負責
+
+3) 指令模式（高層）
+   - 設定/查詢類：InitRobot、spd/setspeed、acc、accs、readposition、goz0
+   - 行為/流程類：robotaction（定位/取放料）、out（DO 控制）、Probetest（逐點裝配/測試樣板）
+
+4) 安全核心
+   - JumpZ（抬升高度）、SafeY1/SafeY2（跨區保護）、手姿 L/R 切換策略
+   - 任何跨區/跨手姿的移動，皆先抬 Z 至 JumpZ；所有未初始化的安全常數會導致保護失效
+
+================================================================
+二、通訊協定（#202 主通訊）
+================================================================
+1) 送受格式
+   - 上位機每次送入 10 個欄位：Cmd$, Parameter_1$, Parameter_2$, MX$, MY$, MZ$, MU$, MV$, MW$, HP$
+   - 控制器回傳："<cmd>_ok, Here" 或 "<cmd>_err, Here"（Here 為當前位姿）
+   - 每次 Print #202 後必須 Send 以 flush 線路
+
+2) 欄位定義（建議統一）
+   - Cmd$：指令（InitRobot/gohome/robotaction/out/readposition/spd/goz0/acc/accs/setspeed）
+   - Parameter_1$：
+       • robotaction：0=絕對座標、1=相對座標
+       • spd/acc/accs：對應倍率或參數值
+       • out：0=Off、非 0=On
+   - Parameter_2$：
+       • robotaction：0=Jump、1=Go、2=Move（移動模式）
+       • out：DO 通道號
+   - MX$ ~ MW$：X/Y/Z/U/V/W（依絕對/相對模式解釋）
+   - HP$：手姿 "l"=左手、"r"=右手；空字串 = 沿用現況
+
+3) 典型封包（例）
+   - 絕對 Go 到 X=100,Y=200,Z=-350,U=180：
+     robotaction, 0, 1, 100, 200, -350, 180, 0, 0, r
+   - 相對 Jump X+10：
+     robotaction, 1, 0, 10, 0, 0, 0, 0, 0, ""
+
+4) 錯誤回覆
+   - "<cmd>_err, Here"；必要時可擴充為 "<cmd>_err,<ErrCode>,Here"（建議）
+
+================================================================
+三、程式主流程（Function main）
+================================================================
+1) 初始化
+   - InitRobot：啟動馬達、速度/加速度、JumpZ 與各種安全常數（建議落地設定）
+   - OnErr GoTo eHandler：統一錯誤攔截
+
+2) 建立主通訊
+   - OpenNet #202 As Server → WaitNet #202
+   - 成功回傳 "START"
+
+3) 啟動 IO 子執行緒
+   - threadExit=False → Xqt iothread（#201 通訊）
+
+4) 主迴圈
+   - Input #202 讀 10 欄位 → Select Cmd$ 分派對應函式
+   - 每次回應 Print 後 Send
+   - 未知指令 → 回 "11988","Cmd_err"（可改為 "<cmd>_err"）
+
+5) 全域錯誤處理（eHandler）
+   - CloseNet #202、列印 Err/ErrMsg/Ert/Erl/Era、Errflg=1
+
+================================================================
+四、功能說明與流程
+================================================================
+A. InitRobot（初始化）
+   目的：使手臂進入可控狀態並套用安全/速度參數
+   流程：
+   1) If Motor=Off → Motor On
+   2) Power Low → Reset → Power High
+   3) 設定速度：Speed、Accel、SpeedR、AccelR、SpeedS、AccelS
+   4) 安全常數：JumpZ、SafeY1/2、SafeLJ*/SafeRJ*（務必依現場確定）
+   5) Spdfactor、Errflg 初始
+   回覆：InitRobot_ok, Here
+
+B. gohome（回原點/健康檢查）
+   目前僅回覆 ok，無動作；可擴充為：抬 Z → 安全點 → Home → 待機點
+
+C. readposition（座標回報）
+   直接回傳 readposition_ok, Here
+   用途：上位機抓當前位姿，做閉迴圈或監看
+
+D. SetSpeed / spd（速度倍率）
+   Parameter_1$ ≤0 → SpeedFactor=1；否則設為傳入值
+   回覆：spd_ok, Here
+   備註：Spdfactor 為全域記錄
+
+E. acc / accs（加速度與線性加速度）
+   acc：Accel A, D
+   accs：AccelS A, D
+   回覆：acc_ok / accs_ok, Here
+
+F. goz0（抬 Z 至安全高度）
+   Move Here :Z(JumpZ)
+   回覆：goz0_ok, Here
+   備註：請勿使用硬碼 :Z(-1)，統一採 JumpZ
+
+G. output（簡易 DO 控制，走 #202 通道）
+   Parameter_1$：0=Off、非 0=On
+   Parameter_2$：DO 通道號
+   動作：On/Off 指定 DO，回覆 out_ok, Here
+
+H. iothread（IO 子執行緒，走 #201 通道）
+   建議作法：OpenNet #201/WaitNet #201 一次；迴圈讀取指令，threadExit=True 時退出並 CloseNet
+   支援：requestio（回 In/Out snapshot）、out（setout）
+
+I. requestio（IO 狀態回傳）
+   回覆："requestio_ok", In(0),",",In(1),",",Out(0),",",Out(1),",","#"
+   可擴充為更多點位或 JSON 風格字串
+
+J. setout（IO 設定，走 #201）
+   ioParameter_1$：0=Off、1=On、2=Err
+   ioParameter_2$：DO 通道
+   成功回 "out_ok"
+
+K. putaction（預留模板）
+   目前僅 SpeedFactor 1；可擴成「放料 SOP」：到位→Z 下降→釋放→Z 上升→退避
+
+L. robotaction（核心定位/取放料行為）
+   目的：依上位機座標與模式移動（支援 L/R 手姿）
+   重要參數：
+     - Parameter_1$：0=絕對、1=相對
+     - Parameter_2$：0=Jump、1=Go、2=Move
+     - HP$：l/r/空
+   流程：
+     1) 解析 P(999)：
+        • 絕對：XY(...)/L 或 /R（依 HP$），或不指定沿用 Hand(Here)
+        • 相對：Here + XY(...)/R 或 /L（依 Hand(Here)）
+     2) 安全過渡：Move Here :Z(JumpZ)（必要時執行跨區 SafeY 策略）
+     3) moveMode 執行：Jump/Go/Move P(999)
+     4) 回覆：robotaction_ok（或 err）
+   備註：跨區/手姿切換需配合 SafeY1/2 與 RtoL/LtoR 教點，並確認教點存在
+
+M. Probetest（逐點裝配/測試樣板）
+   角色：示範型「到位→下壓/接觸→外部工具動作→退開」循環
+   典型用途：螺絲鎖付、點焊、探針測試、壓合測試
+   主要步驟：
+     1) 組態：JumpZ、速度/加速度（Power High/Speed/Accel/SpeedR/AccelR/SpeedS/AccelS）
+     2) 逐點流程（Save2、R9、L0、R8、L1、…、L9）：
+        a) Jump 目標 :Z(JumpZ)（抬高移動到點位上方）
+        b) Go 目標（降至加工/測試高度）
+        c) On Hit（開啟接觸/探測訊號）
+        d) Wait 0.5（接觸穩定）
+        e) On Motor1（啟動外部工具：電批/真空泵/小馬達）
+        f) Wait 2.5（加工/吸取時間）
+        g) Off Motor1（停止工具）
+        h) Wait 1.5（緩衝/穩定）
+        i) Off Hit（關閉接觸訊號）
+        j) 跳至下一目標點，重複
+   安全要點：每個教點需示教正確；治具高度對應 JumpZ；加工期間避免過度干涉
+
+================================================================
+五、安全機制與最佳實務
+================================================================
+1) 統一使用 JumpZ：所有抬升請用 :Z(JumpZ)，避免硬值 :Z(-1) 導致失效
+2) SafeY 區域：跨左右區、穿越治具時，先抬 Z，再將 Y 引導至 SafeY 帶，最後降 Z 到工作點
+3) 手姿切換：若需 L/R 切換，請使用中間姿態點（如 RtoL/LtoR）過渡
+4) 速度/加速度：以 InitRobot 統一配置；生產時以 spd/acc/accs 微調
+5) 教點管理：Probetest/robotaction 會涉及多點，請鎖定教點、不隨意覆寫
+6) 例外處理：所有函式採 OnErr → eHandler；回傳 *_err 便於上位機判斷
+
+================================================================
+六、與上位機對接建議
+================================================================
+1) 連線時序
+   - 上位機連 #202 → 等 "START" → 送 InitRobot → 收 *_ok
+   - 送 spd/acc/accs 等參數（選用）→ 收 *_ok
+   - 以 robotaction/out 進行作業
+
+2) 命令冪等
+   - 相同命令重送應不造成危險（建議上位機在 err 後重送前先 readposition）
+
+3) 超時與重連
+   - 上位機應設讀寫超時；失敗時中斷重連
+   - 建議心跳：定期送 readposition 以確認線路存活
+
+4) 失敗處理
+   - 收到 *_err：記錄錯誤與 Here，必要時觸發復歸（goz0 → 安全點）
+
+================================================================
+七、測試與驗收清單（Checklists）
+================================================================
+A. 通訊
+   [ ] #202 連線收到 "START"
+   [ ] InitRobot → spd/acc/accs → readposition OK
+   [ ] 未知 Cmd$ 回傳錯誤
+   [ ] 每次回覆皆伴隨 Send
+
+B. 安全
+   [ ] JumpZ 實測安全（不碰撞最高物件）
+   [ ] SafeY1/SafeY2 經驗證能避免跨區干涉
+   [ ] RtoL/LtoR 皆可到達、姿態正確
+
+C. robotaction（各模式）
+   [ ] 絕對 Jump/Go/Move 到目標點
+   [ ] 相對 Jump/Go/Move 正確位移
+   [ ] HP$="l"/"r"/空 的行為符合預期
+   [ ] 跨區/跨手姿動作不干涉（實測）
+
+D. IO
+   [ ] output（#202）可 On/Off 指定 DO
+   [ ] iothread（#201）可 requestio 與 setout
+   [ ] On/Off Hit 與 Motor1 對應實際硬體
+
+E. Probetest（逐點流程）
+   [ ] 每點：抬高→到位→Hit→Motor1→停止→關 Hit→跳下一點
+   [ ] 等待時間（0.5/2.5/1.5 s）符合製程需求
+   [ ] 全流程無干涉、節拍達成
+
+================================================================
+八、常見問題（FAQ）
+================================================================
+Q1：為什麼 robotaction 有時候會 err？
+A1：多半是安全常數未初始化（JumpZ/SafeY* 為 0）、教點未示教或手姿不一致。請先 InitRobot，並檢查教點。
+
+Q2：Motor1 是哪個馬達？
+A2：外部工具的 DO（不是手臂本身 Servo）。通常接電批/真空泵/小馬達。On/Off 控制啟停。
+
+Q3：gohome 沒回原點？
+A3：目前僅回覆 *_ok 當心跳。若需實際回 Home，請擴充流程：抬 Z→安全點→Home→待機點。
+
+Q4：為什麼有時候 :Z(-1) 不安全？
+A4：-1 只是固定位移，對不同工件高度不可靠。建議統一用 JumpZ，並依治具調整。
+
+Q5：IO 指令該走 #201 還是 #202？
+A5：兩者皆可；若走流程與動作建議用 #202 的 output；PLC 類輪詢與批量 IO 建議走 #201。
+
+================================================================
+九、附錄 A：指令速查表（#202）
+================================================================
+- InitRobot        → 初始化（馬達/速度/安全） → InitRobot_ok
+- gohome           → 目前僅回覆 ok（可擴充） → gohome_ok
+- robotaction      → 定位/取放料（0/1 絕對相對；0/1/2 Jump/Go/Move；HP$=l/r/空） → robotaction_ok
+- out              → DO 控制（P1=0/1 Off/On；P2=通道） → out_ok
+- readposition     → 回 Here → readposition_ok
+- spd/setspeed     → SpeedFactor 倍率 → spd_ok
+- acc              → Accel A,D → acc_ok
+- accs             → AccelS A,D → accs_ok
+- goz0             → Move Here :Z(JumpZ) → goz0_ok
+
+================================================================
+十、附錄 B：建議的實作細節（強烈建議）
+================================================================
+1) 將 :Z(-1) 全面替換為 :Z(JumpZ)
+2) 在 InitRobot 內確實賦值 JumpZ/SafeY*/SafeRJ*/SafeLJ*
+3) 將「跨區/手姿切換」抽象為 SafeTransitTo(p) 子程序：
+   - Move Here :Z(JumpZ)
+   - 若需變更手姿：先到中間姿態點（RtoL/LtoR）
+   - 依 CY 差異導引至 SafeY 帶
+   - 最後才降 Z 到 P
+4) iothread 僅開一次連線；離開時 CloseNet
+5) 所有 Print 之後要 Send；err 也要 Send
+
+================================================================
+十一、附錄 C：Probetest 工序（SOP 文字版）
+================================================================
+對於每一個目標點（Save2, R9, L0, R8, L1, … L9）重複以下步驟：
+1) Jump 目標 :Z(JumpZ)（抬高、避障）
+2) Go 目標（降至工作高度）
+3) On Hit（接觸/探測開始）
+4) Wait 0.5 s（接觸穩定）
+5) On Motor1（啟動外部工具）
+6) Wait 2.5 s（加工/吸取/鎖付時間）
+7) Off Motor1（停止外部工具）
+8) Wait 1.5 s（撤離緩衝）
+9) Off Hit（關閉接觸訊號）
+10) 轉往下一目標，重複以上流程
+
+================================================================
+十二、修改與版本控制建議
+================================================================
+- 使用版本號（v1.0、v1.1…），每次修改記錄：修改人/時間/內容/現場驗證人
+- 教點變動需要審核；修改 JumpZ/SafeY 需要現場二人複檢
+- 上位機若改變協定欄位含義，需同步修訂此文件與程式註解
+
+-- END --

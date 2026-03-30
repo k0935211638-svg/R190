@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>7.3</LangVersion>
+    <RootNamespace>ToroTech.Core.Application</RootNamespace>
+    <PackageId>ToroTech.Core.Application</PackageId>
+    <Version>0.1.0-alpha.1</Version>
+    <Authors>ToroTech</Authors>
+    <Description>Application layer interfaces for ToroTech SI projects. Depends only on Core.Domain.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ToroTech.Core.Domain\ToroTech.Core.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

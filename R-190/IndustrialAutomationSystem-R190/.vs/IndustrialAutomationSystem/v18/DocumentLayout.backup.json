@@ -1,0 +1,600 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789002}|src\\IndustrialAutomation.Application\\IndustrialAutomation.Application.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.application\\services\\mainprocessservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789002}|src\\IndustrialAutomation.Application\\IndustrialAutomation.Application.csproj|solutionrelative:src\\industrialautomation.application\\services\\mainprocessservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789005}|src\\IndustrialAutomation.Presentation\\IndustrialAutomation.Presentation.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.presentation\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789005}|src\\IndustrialAutomation.Presentation\\IndustrialAutomation.Presentation.csproj|solutionrelative:src\\industrialautomation.presentation\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789005}|src\\IndustrialAutomation.Presentation\\IndustrialAutomation.Presentation.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.presentation\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789005}|src\\IndustrialAutomation.Presentation\\IndustrialAutomation.Presentation.csproj|solutionrelative:src\\industrialautomation.presentation\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789005}|src\\IndustrialAutomation.Presentation\\IndustrialAutomation.Presentation.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.presentation\\pages\\robotcontrolpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789005}|src\\IndustrialAutomation.Presentation\\IndustrialAutomation.Presentation.csproj|solutionrelative:src\\industrialautomation.presentation\\pages\\robotcontrolpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789006}|src\\IndustrialAutomation.Startup\\IndustrialAutomation.Startup.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.startup\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789006}|src\\IndustrialAutomation.Startup\\IndustrialAutomation.Startup.csproj|solutionrelative:src\\industrialautomation.startup\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789002}|src\\IndustrialAutomation.Application\\IndustrialAutomation.Application.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.application\\services\\appsettingsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789002}|src\\IndustrialAutomation.Application\\IndustrialAutomation.Application.csproj|solutionrelative:src\\industrialautomation.application\\services\\appsettingsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789005}|src\\IndustrialAutomation.Presentation\\IndustrialAutomation.Presentation.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.presentation\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789005}|src\\IndustrialAutomation.Presentation\\IndustrialAutomation.Presentation.csproj|solutionrelative:src\\industrialautomation.presentation\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789005}|src\\IndustrialAutomation.Presentation\\IndustrialAutomation.Presentation.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.presentation\\pages\\settingspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789005}|src\\IndustrialAutomation.Presentation\\IndustrialAutomation.Presentation.csproj|solutionrelative:src\\industrialautomation.presentation\\pages\\settingspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789005}|src\\IndustrialAutomation.Presentation\\IndustrialAutomation.Presentation.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.presentation\\pages\\iocontrolpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789005}|src\\IndustrialAutomation.Presentation\\IndustrialAutomation.Presentation.csproj|solutionrelative:src\\industrialautomation.presentation\\pages\\iocontrolpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789005}|src\\IndustrialAutomation.Presentation\\IndustrialAutomation.Presentation.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.presentation\\pages\\dashboardpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789005}|src\\IndustrialAutomation.Presentation\\IndustrialAutomation.Presentation.csproj|solutionrelative:src\\industrialautomation.presentation\\pages\\dashboardpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789003}|src\\IndustrialAutomation.Infrastructure\\IndustrialAutomation.Infrastructure.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.infrastructure\\controllers\\epsonrc70tcpcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789003}|src\\IndustrialAutomation.Infrastructure\\IndustrialAutomation.Infrastructure.csproj|solutionrelative:src\\industrialautomation.infrastructure\\controllers\\epsonrc70tcpcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789003}|src\\IndustrialAutomation.Infrastructure\\IndustrialAutomation.Infrastructure.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.infrastructure\\controllers\\epsonrobotcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789003}|src\\IndustrialAutomation.Infrastructure\\IndustrialAutomation.Infrastructure.csproj|solutionrelative:src\\industrialautomation.infrastructure\\controllers\\epsonrobotcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789005}|src\\IndustrialAutomation.Presentation\\IndustrialAutomation.Presentation.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.presentation\\controls\\iocontrolpanel.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789005}|src\\IndustrialAutomation.Presentation\\IndustrialAutomation.Presentation.csproj|solutionrelative:src\\industrialautomation.presentation\\controls\\iocontrolpanel.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789003}|src\\IndustrialAutomation.Infrastructure\\IndustrialAutomation.Infrastructure.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.infrastructure\\controllers\\iohelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789003}|src\\IndustrialAutomation.Infrastructure\\IndustrialAutomation.Infrastructure.csproj|solutionrelative:src\\industrialautomation.infrastructure\\controllers\\iohelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789004}|src\\IndustrialAutomation.InterfaceAdapters\\IndustrialAutomation.InterfaceAdapters.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.interfaceadapters\\viewmodels\\devicestatusviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789004}|src\\IndustrialAutomation.InterfaceAdapters\\IndustrialAutomation.InterfaceAdapters.csproj|solutionrelative:src\\industrialautomation.interfaceadapters\\viewmodels\\devicestatusviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789004}|src\\IndustrialAutomation.InterfaceAdapters\\IndustrialAutomation.InterfaceAdapters.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.interfaceadapters\\viewmodels\\iocontrolpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789004}|src\\IndustrialAutomation.InterfaceAdapters\\IndustrialAutomation.InterfaceAdapters.csproj|solutionrelative:src\\industrialautomation.interfaceadapters\\viewmodels\\iocontrolpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789004}|src\\IndustrialAutomation.InterfaceAdapters\\IndustrialAutomation.InterfaceAdapters.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.interfaceadapters\\viewmodels\\iocontrolviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789004}|src\\IndustrialAutomation.InterfaceAdapters\\IndustrialAutomation.InterfaceAdapters.csproj|solutionrelative:src\\industrialautomation.interfaceadapters\\viewmodels\\iocontrolviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789003}|src\\IndustrialAutomation.Infrastructure\\IndustrialAutomation.Infrastructure.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.infrastructure\\controllers\\keyenceplccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789003}|src\\IndustrialAutomation.Infrastructure\\IndustrialAutomation.Infrastructure.csproj|solutionrelative:src\\industrialautomation.infrastructure\\controllers\\keyenceplccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789002}|src\\IndustrialAutomation.Application\\IndustrialAutomation.Application.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.application\\usecases\\devicemanagementusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789002}|src\\IndustrialAutomation.Application\\IndustrialAutomation.Application.csproj|solutionrelative:src\\industrialautomation.application\\usecases\\devicemanagementusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789004}|src\\IndustrialAutomation.InterfaceAdapters\\IndustrialAutomation.InterfaceAdapters.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.interfaceadapters\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789004}|src\\IndustrialAutomation.InterfaceAdapters\\IndustrialAutomation.InterfaceAdapters.csproj|solutionrelative:src\\industrialautomation.interfaceadapters\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789003}|src\\IndustrialAutomation.Infrastructure\\IndustrialAutomation.Infrastructure.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.infrastructure\\services\\windowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789003}|src\\IndustrialAutomation.Infrastructure\\IndustrialAutomation.Infrastructure.csproj|solutionrelative:src\\industrialautomation.infrastructure\\services\\windowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789003}|src\\IndustrialAutomation.Infrastructure\\IndustrialAutomation.Infrastructure.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.infrastructure\\industrialautomation.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789003}|src\\IndustrialAutomation.Infrastructure\\IndustrialAutomation.Infrastructure.csproj|solutionrelative:src\\industrialautomation.infrastructure\\industrialautomation.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789001}|src\\IndustrialAutomation.Domain\\IndustrialAutomation.Domain.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.domain\\valueobjects\\actionresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789001}|src\\IndustrialAutomation.Domain\\IndustrialAutomation.Domain.csproj|solutionrelative:src\\industrialautomation.domain\\valueobjects\\actionresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789002}|src\\IndustrialAutomation.Application\\IndustrialAutomation.Application.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.application\\usecases\\workflowexecutionusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789002}|src\\IndustrialAutomation.Application\\IndustrialAutomation.Application.csproj|solutionrelative:src\\industrialautomation.application\\usecases\\workflowexecutionusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789004}|src\\IndustrialAutomation.InterfaceAdapters\\IndustrialAutomation.InterfaceAdapters.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.interfaceadapters\\viewmodels\\devicesettingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789004}|src\\IndustrialAutomation.InterfaceAdapters\\IndustrialAutomation.InterfaceAdapters.csproj|solutionrelative:src\\industrialautomation.interfaceadapters\\viewmodels\\devicesettingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789002}|src\\IndustrialAutomation.Application\\IndustrialAutomation.Application.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.application\\interfaces\\iiohelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789002}|src\\IndustrialAutomation.Application\\IndustrialAutomation.Application.csproj|solutionrelative:src\\industrialautomation.application\\interfaces\\iiohelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789002}|src\\IndustrialAutomation.Application\\IndustrialAutomation.Application.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.application\\interfaces\\iepsonrobotcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789002}|src\\IndustrialAutomation.Application\\IndustrialAutomation.Application.csproj|solutionrelative:src\\industrialautomation.application\\interfaces\\iepsonrobotcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789005}|src\\IndustrialAutomation.Presentation\\IndustrialAutomation.Presentation.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.presentation\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789005}|src\\IndustrialAutomation.Presentation\\IndustrialAutomation.Presentation.csproj|solutionrelative:src\\industrialautomation.presentation\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789006}|src\\IndustrialAutomation.Startup\\IndustrialAutomation.Startup.csproj|c:\\mac\\home\\desktop\\\uFF42\uFF42\uFF55\\\uFF52sensor\\r-190\\industrialautomationsystem-r190\\src\\industrialautomation.startup\\industrialautomation.startup.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A1234567-1234-1234-1234-123456789006}|src\\IndustrialAutomation.Startup\\IndustrialAutomation.Startup.csproj|solutionrelative:src\\industrialautomation.startup\\industrialautomation.startup.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Mac\\Home\\Desktop\\A1-110-P\\IndustrialAutomationSystem-trunroll\\src\\IndustrialAutomation.Presentation\\Pages\\RobotControlPageSimple.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Mac\\Home\\Desktop\\A1-110-P\\IndustrialAutomationSystem-trunroll\\src\\IndustrialAutomation.Infrastructure\\Controllers\\EpsonRC70ScrewController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 17,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainProcessService.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Application\\Services\\MainProcessService.cs",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.Application\\Services\\MainProcessService.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Application\\Services\\MainProcessService.cs",
+              "RelativeToolTip": "src\\IndustrialAutomation.Application\\Services\\MainProcessService.cs",
+              "ViewState": "AgIAAHECAACgaGZmZmYuwHICAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T09:54:07.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Presentation\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.Presentation\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Presentation\\MainWindow.xaml.cs",
+              "RelativeToolTip": "src\\IndustrialAutomation.Presentation\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T09:52:24.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Startup\\Program.cs",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.Startup\\Program.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Startup\\Program.cs",
+              "RelativeToolTip": "src\\IndustrialAutomation.Startup\\Program.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAUwGwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:58:52.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Presentation\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.Presentation\\MainWindow.xaml",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Presentation\\MainWindow.xaml",
+              "RelativeToolTip": "src\\IndustrialAutomation.Presentation\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-29T03:58:52.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DashboardPage.xaml",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Presentation\\Pages\\DashboardPage.xaml",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.Presentation\\Pages\\DashboardPage.xaml",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Presentation\\Pages\\DashboardPage.xaml",
+              "RelativeToolTip": "src\\IndustrialAutomation.Presentation\\Pages\\DashboardPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-29T03:58:52.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RobotControlPage.xaml",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Presentation\\Pages\\RobotControlPage.xaml",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.Presentation\\Pages\\RobotControlPage.xaml",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Presentation\\Pages\\RobotControlPage.xaml",
+              "RelativeToolTip": "src\\IndustrialAutomation.Presentation\\Pages\\RobotControlPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-29T03:58:52.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppSettingsService.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Application\\Services\\AppSettingsService.cs",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.Application\\Services\\AppSettingsService.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Application\\Services\\AppSettingsService.cs",
+              "RelativeToolTip": "src\\IndustrialAutomation.Application\\Services\\AppSettingsService.cs",
+              "ViewState": "AgIAAKkAAAAAAAAAAAASwLoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:58:52.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SettingsPage.xaml",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Presentation\\Pages\\SettingsPage.xaml",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.Presentation\\Pages\\SettingsPage.xaml",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Presentation\\Pages\\SettingsPage.xaml",
+              "RelativeToolTip": "src\\IndustrialAutomation.Presentation\\Pages\\SettingsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-29T03:58:52.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "RobotControlPageSimple.xaml",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\A1-110-P\\IndustrialAutomationSystem-trunroll\\src\\IndustrialAutomation.Presentation\\Pages\\RobotControlPageSimple.xaml",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\A1-110-P\\IndustrialAutomationSystem-trunroll\\src\\IndustrialAutomation.Presentation\\Pages\\RobotControlPageSimple.xaml",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\A1-110-P\\IndustrialAutomationSystem-trunroll\\src\\IndustrialAutomation.Presentation\\Pages\\RobotControlPageSimple.xaml",
+              "RelativeToolTip": "..\\..\\..\\..\\A1-110-P\\IndustrialAutomationSystem-trunroll\\src\\IndustrialAutomation.Presentation\\Pages\\RobotControlPageSimple.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-29T03:58:52.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EpsonRC70TcpController.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Infrastructure\\Controllers\\EpsonRC70TcpController.cs",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.Infrastructure\\Controllers\\EpsonRC70TcpController.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Infrastructure\\Controllers\\EpsonRC70TcpController.cs",
+              "RelativeToolTip": "src\\IndustrialAutomation.Infrastructure\\Controllers\\EpsonRC70TcpController.cs",
+              "ViewState": "AgIAAPcAAAAAAAAAAAAqwOkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:58:52.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Presentation\\App.xaml",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.Presentation\\App.xaml",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Presentation\\App.xaml",
+              "RelativeToolTip": "src\\IndustrialAutomation.Presentation\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-29T03:58:52.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "EpsonRC70ScrewController.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\A1-110-P\\IndustrialAutomationSystem-trunroll\\src\\IndustrialAutomation.Infrastructure\\Controllers\\EpsonRC70ScrewController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\A1-110-P\\IndustrialAutomationSystem-trunroll\\src\\IndustrialAutomation.Infrastructure\\Controllers\\EpsonRC70ScrewController.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\A1-110-P\\IndustrialAutomationSystem-trunroll\\src\\IndustrialAutomation.Infrastructure\\Controllers\\EpsonRC70ScrewController.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\A1-110-P\\IndustrialAutomationSystem-trunroll\\src\\IndustrialAutomation.Infrastructure\\Controllers\\EpsonRC70ScrewController.cs",
+              "ViewState": "AgIAAIIBAAAAAAAAAAAiwIwBAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:58:52.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IoControlPanel.xaml",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Presentation\\Controls\\IoControlPanel.xaml",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.Presentation\\Controls\\IoControlPanel.xaml",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Presentation\\Controls\\IoControlPanel.xaml",
+              "RelativeToolTip": "src\\IndustrialAutomation.Presentation\\Controls\\IoControlPanel.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-29T03:58:52.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IoHelper.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Infrastructure\\Controllers\\IoHelper.cs",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.Infrastructure\\Controllers\\IoHelper.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Infrastructure\\Controllers\\IoHelper.cs",
+              "RelativeToolTip": "src\\IndustrialAutomation.Infrastructure\\Controllers\\IoHelper.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:58:52.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IoControlPage.xaml",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Presentation\\Pages\\IoControlPage.xaml",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.Presentation\\Pages\\IoControlPage.xaml",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Presentation\\Pages\\IoControlPage.xaml",
+              "RelativeToolTip": "src\\IndustrialAutomation.Presentation\\Pages\\IoControlPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-29T03:58:52.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DeviceStatusViewModel.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.InterfaceAdapters\\ViewModels\\DeviceStatusViewModel.cs",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.InterfaceAdapters\\ViewModels\\DeviceStatusViewModel.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.InterfaceAdapters\\ViewModels\\DeviceStatusViewModel.cs",
+              "RelativeToolTip": "src\\IndustrialAutomation.InterfaceAdapters\\ViewModels\\DeviceStatusViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:58:52.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IoControlPageViewModel.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.InterfaceAdapters\\ViewModels\\IoControlPageViewModel.cs",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.InterfaceAdapters\\ViewModels\\IoControlPageViewModel.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.InterfaceAdapters\\ViewModels\\IoControlPageViewModel.cs",
+              "RelativeToolTip": "src\\IndustrialAutomation.InterfaceAdapters\\ViewModels\\IoControlPageViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:58:52.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EpsonRobotController.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Infrastructure\\Controllers\\EpsonRobotController.cs",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.Infrastructure\\Controllers\\EpsonRobotController.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Infrastructure\\Controllers\\EpsonRobotController.cs",
+              "RelativeToolTip": "src\\IndustrialAutomation.Infrastructure\\Controllers\\EpsonRobotController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJEAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:58:52.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IoControlViewModel.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.InterfaceAdapters\\ViewModels\\IoControlViewModel.cs",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.InterfaceAdapters\\ViewModels\\IoControlViewModel.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.InterfaceAdapters\\ViewModels\\IoControlViewModel.cs",
+              "RelativeToolTip": "src\\IndustrialAutomation.InterfaceAdapters\\ViewModels\\IoControlViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:58:52.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "KeyencePlcController.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Infrastructure\\Controllers\\KeyencePlcController.cs",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.Infrastructure\\Controllers\\KeyencePlcController.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Infrastructure\\Controllers\\KeyencePlcController.cs",
+              "RelativeToolTip": "src\\IndustrialAutomation.Infrastructure\\Controllers\\KeyencePlcController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:58:52.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAFAHAAAAAAAAAAAYwGAHAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-08-17T13:24:12.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IndustrialAutomation.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Infrastructure\\IndustrialAutomation.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.Infrastructure\\IndustrialAutomation.Infrastructure.csproj",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Infrastructure\\IndustrialAutomation.Infrastructure.csproj",
+              "RelativeToolTip": "src\\IndustrialAutomation.Infrastructure\\IndustrialAutomation.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-29T03:58:52.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "WindowService.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Infrastructure\\Services\\WindowService.cs",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.Infrastructure\\Services\\WindowService.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Infrastructure\\Services\\WindowService.cs",
+              "RelativeToolTip": "src\\IndustrialAutomation.Infrastructure\\Services\\WindowService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:58:52.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.InterfaceAdapters\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.InterfaceAdapters\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.InterfaceAdapters\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "src\\IndustrialAutomation.InterfaceAdapters\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwBkAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:58:52.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ActionResult.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Domain\\ValueObjects\\ActionResult.cs",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.Domain\\ValueObjects\\ActionResult.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Domain\\ValueObjects\\ActionResult.cs",
+              "RelativeToolTip": "src\\IndustrialAutomation.Domain\\ValueObjects\\ActionResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:58:52.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DeviceManagementUseCase.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Application\\UseCases\\DeviceManagementUseCase.cs",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.Application\\UseCases\\DeviceManagementUseCase.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Application\\UseCases\\DeviceManagementUseCase.cs",
+              "RelativeToolTip": "src\\IndustrialAutomation.Application\\UseCases\\DeviceManagementUseCase.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAmwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:58:52.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "WorkflowExecutionUseCase.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Application\\UseCases\\WorkflowExecutionUseCase.cs",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.Application\\UseCases\\WorkflowExecutionUseCase.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Application\\UseCases\\WorkflowExecutionUseCase.cs",
+              "RelativeToolTip": "src\\IndustrialAutomation.Application\\UseCases\\WorkflowExecutionUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:58:52.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DeviceSettingsViewModel.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.InterfaceAdapters\\ViewModels\\DeviceSettingsViewModel.cs",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.InterfaceAdapters\\ViewModels\\DeviceSettingsViewModel.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.InterfaceAdapters\\ViewModels\\DeviceSettingsViewModel.cs",
+              "RelativeToolTip": "src\\IndustrialAutomation.InterfaceAdapters\\ViewModels\\DeviceSettingsViewModel.cs",
+              "ViewState": "AgIAAIYBAAAAAAAAAAAqwKMBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:58:52.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IIoHelper.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Application\\Interfaces\\IIoHelper.cs",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.Application\\Interfaces\\IIoHelper.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Application\\Interfaces\\IIoHelper.cs",
+              "RelativeToolTip": "src\\IndustrialAutomation.Application\\Interfaces\\IIoHelper.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:58:52.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IEpsonRobotController.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Application\\Interfaces\\IEpsonRobotController.cs",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.Application\\Interfaces\\IEpsonRobotController.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Application\\Interfaces\\IEpsonRobotController.cs",
+              "RelativeToolTip": "src\\IndustrialAutomation.Application\\Interfaces\\IEpsonRobotController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:58:52.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Presentation\\App.xaml.cs",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.Presentation\\App.xaml.cs",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Presentation\\App.xaml.cs",
+              "RelativeToolTip": "src\\IndustrialAutomation.Presentation\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:58:52.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IndustrialAutomation.Startup.csproj",
+              "DocumentMoniker": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Startup\\IndustrialAutomation.Startup.csproj",
+              "RelativeDocumentMoniker": "src\\IndustrialAutomation.Startup\\IndustrialAutomation.Startup.csproj",
+              "ToolTip": "C:\\Mac\\Home\\Desktop\\\uFF22\uFF22\uFF35\\\uFF32sensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Startup\\IndustrialAutomation.Startup.csproj",
+              "RelativeToolTip": "src\\IndustrialAutomation.Startup\\IndustrialAutomation.Startup.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-29T03:58:52.551Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 143,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

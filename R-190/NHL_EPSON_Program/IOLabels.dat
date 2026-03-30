@@ -1,0 +1,114 @@
+ENVT0100,LM:2026/02/04 05:26:50:668,DS:0000001694,CS:02099,MA:CC-82-7F-9C-6B-2C,EI:           
+sRCVersion="7.5.1"
+InputBitLabels {
+	nNumberOfLabels=8
+	Label1 {
+		nBit=0
+		sLabel="CY_Open_Senser"
+		sDescription=""
+	}
+	Label2 {
+		nBit=1
+		sLabel="CY_Close_Senser"
+		sDescription=""
+	}
+	Label3 {
+		nBit=2
+		sLabel="CY_In_Senser"
+		sDescription=""
+	}
+	Label4 {
+		nBit=3
+		sLabel="CY_Out_Senser"
+		sDescription=""
+	}
+	Label5 {
+		nBit=4
+		sLabel="CY_Copper_Open_Senser"
+		sDescription=""
+	}
+	Label6 {
+		nBit=5
+		sLabel="CY_Copper_Close_Senser"
+		sDescription=""
+	}
+	Label7 {
+		nBit=6
+		sLabel="CY_Copper_In_Senser"
+		sDescription=""
+	}
+	Label8 {
+		nBit=7
+		sLabel="CY_Copper_Out_Senser"
+		sDescription=""
+	}
+}
+InputByteLabels {
+	nNumberOfLabels=0
+}
+InputWordLabels {
+	nNumberOfLabels=0
+}
+OutputBitLabels {
+	nNumberOfLabels=9
+	Label1 {
+		nBit=0
+		sLabel="CY_Open"
+		sDescription=""
+	}
+	Label2 {
+		nBit=1
+		sLabel="CY_Close"
+		sDescription=""
+	}
+	Label3 {
+		nBit=2
+		sLabel="CY_In"
+		sDescription=""
+	}
+	Label4 {
+		nBit=3
+		sLabel="CY_Out"
+		sDescription=""
+	}
+	Label5 {
+		nBit=4
+		sLabel="CY_Copper_Open"
+		sDescription=""
+	}
+	Label6 {
+		nBit=5
+		sLabel="CY_Copper_Close"
+		sDescription=""
+	}
+	Label7 {
+		nBit=6
+		sLabel="CY_Copper_In"
+		sDescription=""
+	}
+	Label8 {
+		nBit=7
+		sLabel="CY_Copper_Out"
+		sDescription=""
+	}
+	Label9 {
+		nBit=8
+		sLabel="Light_Switch"
+		sDescription=""
+	}
+}
+OutputByteLabels {
+	nNumberOfLabels=0
+}
+OutputWordLabels {
+	nNumberOfLabels=0
+}
+MemoryBitLabels {
+	nNumberOfLabels=0
+}
+MemoryByteLabels {
+	nNumberOfLabels=0
+}
+MemoryWordLabels {
+	nNumberOfLabels=0
+}

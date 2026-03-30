@@ -1,0 +1,40 @@
+{
+  "runtimeTarget": {
+    "name": ".NETStandard,Version=v2.0/",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETStandard,Version=v2.0": {},
+    ".NETStandard,Version=v2.0/": {
+      "ToroTech.Core.Application/0.1.0-alpha.1": {
+        "dependencies": {
+          "ToroTech.Core.Domain": "0.1.0-alpha.1"
+        },
+        "runtime": {
+          "ToroTech.Core.Application.dll": {}
+        }
+      },
+      "ToroTech.Core.Domain/0.1.0-alpha.1": {
+        "runtime": {
+          "ToroTech.Core.Domain.dll": {
+            "assemblyVersion": "0.1.0.0",
+            "fileVersion": "0.1.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ToroTech.Core.Application/0.1.0-alpha.1": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ToroTech.Core.Domain/0.1.0-alpha.1": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

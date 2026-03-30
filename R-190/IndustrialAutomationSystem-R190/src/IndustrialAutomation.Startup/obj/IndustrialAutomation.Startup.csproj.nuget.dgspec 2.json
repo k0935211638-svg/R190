@@ -1,0 +1,635 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Startup\\IndustrialAutomation.Startup.csproj": {}
+  },
+  "projects": {
+    "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Application\\IndustrialAutomation.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Application\\IndustrialAutomation.Application.csproj",
+        "projectName": "IndustrialAutomation.Application",
+        "projectPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Application\\IndustrialAutomation.Application.csproj",
+        "packagesPath": "C:\\Users\\jasonlee\\.nuget\\packages\\",
+        "outputPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\jasonlee\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Domain\\IndustrialAutomation.Domain.csproj": {
+                "projectPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Domain\\IndustrialAutomation.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Configuration.Binder": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Logging.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "System.IO.Ports": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Domain\\IndustrialAutomation.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Domain\\IndustrialAutomation.Domain.csproj",
+        "projectName": "IndustrialAutomation.Domain",
+        "projectPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Domain\\IndustrialAutomation.Domain.csproj",
+        "packagesPath": "C:\\Users\\jasonlee\\.nuget\\packages\\",
+        "outputPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\jasonlee\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Infrastructure\\IndustrialAutomation.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Infrastructure\\IndustrialAutomation.Infrastructure.csproj",
+        "projectName": "IndustrialAutomation.Infrastructure",
+        "projectPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Infrastructure\\IndustrialAutomation.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\jasonlee\\.nuget\\packages\\",
+        "outputPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\jasonlee\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\lib\\ToroTech\\ToroTech.DevicePack.KeyenceMotion\\ToroTech.DevicePack.KeyenceMotion.csproj": {
+                "projectPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\lib\\ToroTech\\ToroTech.DevicePack.KeyenceMotion\\ToroTech.DevicePack.KeyenceMotion.csproj"
+              },
+              "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Application\\IndustrialAutomation.Application.csproj": {
+                "projectPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Application\\IndustrialAutomation.Application.csproj"
+              },
+              "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Domain\\IndustrialAutomation.Domain.csproj": {
+                "projectPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Domain\\IndustrialAutomation.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "EPPlus": {
+              "target": "Package",
+              "version": "[7.0.10, )"
+            },
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Logging": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Logging.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Logging.Console": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "System.IO.Ports": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            },
+            "System.Management": {
+              "target": "Package",
+              "version": "[4.5.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.InterfaceAdapters\\IndustrialAutomation.InterfaceAdapters.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.InterfaceAdapters\\IndustrialAutomation.InterfaceAdapters.csproj",
+        "projectName": "IndustrialAutomation.InterfaceAdapters",
+        "projectPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.InterfaceAdapters\\IndustrialAutomation.InterfaceAdapters.csproj",
+        "packagesPath": "C:\\Users\\jasonlee\\.nuget\\packages\\",
+        "outputPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.InterfaceAdapters\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\jasonlee\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Application\\IndustrialAutomation.Application.csproj": {
+                "projectPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Application\\IndustrialAutomation.Application.csproj"
+              },
+              "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Domain\\IndustrialAutomation.Domain.csproj": {
+                "projectPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Domain\\IndustrialAutomation.Domain.csproj"
+              },
+              "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Infrastructure\\IndustrialAutomation.Infrastructure.csproj": {
+                "projectPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Infrastructure\\IndustrialAutomation.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "CommunityToolkit.Mvvm": {
+              "target": "Package",
+              "version": "[8.2.2, )"
+            },
+            "Microsoft.Extensions.Logging.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "System.IO.Ports": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Presentation\\IndustrialAutomation.Presentation.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Presentation\\IndustrialAutomation.Presentation.csproj",
+        "projectName": "IndustrialAutomation.Presentation",
+        "projectPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Presentation\\IndustrialAutomation.Presentation.csproj",
+        "packagesPath": "C:\\Users\\jasonlee\\.nuget\\packages\\",
+        "outputPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Presentation\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\jasonlee\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.InterfaceAdapters\\IndustrialAutomation.InterfaceAdapters.csproj": {
+                "projectPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.InterfaceAdapters\\IndustrialAutomation.InterfaceAdapters.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "Microsoft.Extensions.DependencyInjection": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Hosting": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Logging": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Logging.Console": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-arm64",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Startup\\IndustrialAutomation.Startup.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Startup\\IndustrialAutomation.Startup.csproj",
+        "projectName": "IndustrialAutomation.Startup",
+        "projectPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Startup\\IndustrialAutomation.Startup.csproj",
+        "packagesPath": "C:\\Users\\jasonlee\\.nuget\\packages\\",
+        "outputPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Startup\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\jasonlee\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\lib\\ToroTech\\ToroTech.DevicePack.KeyenceMotion\\ToroTech.DevicePack.KeyenceMotion.csproj": {
+                "projectPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\lib\\ToroTech\\ToroTech.DevicePack.KeyenceMotion\\ToroTech.DevicePack.KeyenceMotion.csproj"
+              },
+              "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Application\\IndustrialAutomation.Application.csproj": {
+                "projectPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Application\\IndustrialAutomation.Application.csproj"
+              },
+              "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Domain\\IndustrialAutomation.Domain.csproj": {
+                "projectPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Domain\\IndustrialAutomation.Domain.csproj"
+              },
+              "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Infrastructure\\IndustrialAutomation.Infrastructure.csproj": {
+                "projectPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Infrastructure\\IndustrialAutomation.Infrastructure.csproj"
+              },
+              "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.InterfaceAdapters\\IndustrialAutomation.InterfaceAdapters.csproj": {
+                "projectPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.InterfaceAdapters\\IndustrialAutomation.InterfaceAdapters.csproj"
+              },
+              "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Presentation\\IndustrialAutomation.Presentation.csproj": {
+                "projectPath": "C:\\Mac\\Home\\Desktop\\ＢＢＵ\\Ｒsensor\\R-190\\IndustrialAutomationSystem-R190\\src\\IndustrialAutomation.Presentation\\IndustrialAutomation.Presentation.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "Microsoft.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Configuration.Json": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.DependencyInjection": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Hosting": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Logging": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Logging.Console": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-arm64",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+D:\C#\Projects\IndustrialAutomationSystem\RC70Test\bin\Debug\net9.0\RC70Test.exe
+D:\C#\Projects\IndustrialAutomationSystem\RC70Test\bin\Debug\net9.0\RC70Test.deps.json
+D:\C#\Projects\IndustrialAutomationSystem\RC70Test\bin\Debug\net9.0\RC70Test.runtimeconfig.json
+D:\C#\Projects\IndustrialAutomationSystem\RC70Test\bin\Debug\net9.0\RC70Test.dll
+D:\C#\Projects\IndustrialAutomationSystem\RC70Test\bin\Debug\net9.0\RC70Test.pdb
+D:\C#\Projects\IndustrialAutomationSystem\RC70Test\obj\Debug\net9.0\RC70Test.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\Projects\IndustrialAutomationSystem\RC70Test\obj\Debug\net9.0\RC70Test.AssemblyInfoInputs.cache
+D:\C#\Projects\IndustrialAutomationSystem\RC70Test\obj\Debug\net9.0\RC70Test.AssemblyInfo.cs
+D:\C#\Projects\IndustrialAutomationSystem\RC70Test\obj\Debug\net9.0\RC70Test.csproj.CoreCompileInputs.cache
+D:\C#\Projects\IndustrialAutomationSystem\RC70Test\obj\Debug\net9.0\RC70Test.dll
+D:\C#\Projects\IndustrialAutomationSystem\RC70Test\obj\Debug\net9.0\refint\RC70Test.dll
+D:\C#\Projects\IndustrialAutomationSystem\RC70Test\obj\Debug\net9.0\RC70Test.pdb
+D:\C#\Projects\IndustrialAutomationSystem\RC70Test\obj\Debug\net9.0\RC70Test.genruntimeconfig.cache
+D:\C#\Projects\IndustrialAutomationSystem\RC70Test\obj\Debug\net9.0\ref\RC70Test.dll

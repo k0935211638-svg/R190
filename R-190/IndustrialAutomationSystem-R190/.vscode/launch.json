@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Launch Industrial Automation System",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build",
+            "program": "${workspaceFolder}/src/IndustrialAutomation.Startup/bin/Debug/net8.0-windows/IndustrialAutomation.Startup.exe",
+            "args": [],
+            "cwd": "${workspaceFolder}/src/IndustrialAutomation.Startup",
+            "console": "internalConsole",
+            "stopAtEntry": false
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip3 install:*)",
+      "Bash(python3:*)",
+      "Bash(dotnet build:*)",
+      "Bash(export PATH=\"$PATH:/usr/local/share/dotnet:/usr/local/bin\")",
+      "Bash(export PATH=\"$PATH:/usr/local/share/dotnet:/usr/local/bin:/usr/bin\")",
+      "WebFetch(domain:files.support.epson.com)",
+      "Read(//usr/local/share/dotnet/**)",
+      "Read(//opt/homebrew/bin/**)",
+      "Bash(iconv -f ISO-8859-1 -t UTF-8 \"/Users/jasonlee/Desktop/ＢＢＵ/Ｒsensor/R-190/NHL_EPSON_Program/IOLabels.dat\")",
+      "Bash(grep -E \"\\\\.cs$\")",
+      "Bash(cp -R \"/Users/jasonlee/Desktop/ＢＢＵ/Ｒsensor/M1256_底殼點膠/lib/ToroTech/ToroTech.Core.Domain\" \"/Users/jasonlee/Desktop/ＢＢＵ/Ｒsensor/R-190/IndustrialAutomationSystem-R190/lib/ToroTech/\")",
+      "Bash(cp -R \"/Users/jasonlee/Desktop/ＢＢＵ/Ｒsensor/M1256_底殼點膠/lib/ToroTech/ToroTech.Core.Application\" \"/Users/jasonlee/Desktop/ＢＢＵ/Ｒsensor/R-190/IndustrialAutomationSystem-R190/lib/ToroTech/\")",
+      "Bash(cp -R \"/Users/jasonlee/Desktop/ＢＢＵ/Ｒsensor/M1256_底殼點膠/lib/ToroTech/ToroTech.DevicePack.KeyenceKV\" \"/Users/jasonlee/Desktop/ＢＢＵ/Ｒsensor/R-190/IndustrialAutomationSystem-R190/lib/ToroTech/\")",
+      "Bash(cp -R \"/Users/jasonlee/Desktop/ＢＢＵ/Ｒsensor/M1256_底殼點膠/lib/ToroTech/ToroTech.DevicePack.KeyenceMotion\" \"/Users/jasonlee/Desktop/ＢＢＵ/Ｒsensor/R-190/IndustrialAutomationSystem-R190/lib/ToroTech/\")",
+      "Bash(export PATH=\"$HOME/.dotnet:$PATH:/usr/local/share/dotnet:/usr/local/bin\")",
+      "Bash(export PATH=\"$HOME/.dotnet:$PATH:/usr/local/share/dotnet:/usr/local/bin:/usr/bin\")",
+      "Read(//Users/jasonlee/Desktop/ＢＢＵ/Ｒsensor/R-190/IndustrialAutomationSystem-R190/$HOME/.dotnet/**)",
+      "Bash(find / -name dotnet -type f)",
+      "Bash(grep -r \"IEpsonRobotController\\\\|EpsonRobotController\" /Users/jasonlee/Desktop/ＢＢＵ/Ｒsensor/R-190/IndustrialAutomationSystem-R190/src --include=*.cs)",
+      "WebSearch",
+      "WebFetch(domain:arizonam.com)",
+      "Bash(brew install:*)",
+      "Bash(find /Users/jasonlee/Desktop/ＢＢＵ/Ｒsensor/R-190 -type f -name *IO* -o -name *Input* -o -name *Output*)",
+      "Bash(find /Users/jasonlee/Desktop/ＢＢＵ/Ｒsensor/R-190 -type f \\\\\\(-name *mapping* -o -name *config* -o -name *channel* \\\\\\))",
+      "Bash(find /Users/jasonlee/Desktop/ＢＢＵ/Ｒsensor/R-190 -type f -name *.xlsx)",
+      "Bash(find /Users/jasonlee/Desktop/ＢＢＵ/Ｒsensor/R-190 -type f \\\\\\(-name *.cs -o -name *.md -o -name *.json -o -name *.xlsx -o -name *.dat \\\\\\))",
+      "Bash(find /Users/jasonlee/Desktop/ＢＢＵ/Ｒsensor/R-190/IndustrialAutomationSystem-R190 -type f \\\\\\(-name *.xlsx -o -name *signal* -o -name *mapping* -o -name *config* \\\\\\) ! -path */bin/* ! -path */obj/*)",
+      "Bash(export PATH=\"$HOME/.dotnet:$PATH\")",
+      "Bash(export PATH=\"/usr/bin:/usr/local/bin:$HOME/.dotnet:$PATH\")",
+      "Read(//Users/jasonlee/**)"
+    ]
+  }
+}

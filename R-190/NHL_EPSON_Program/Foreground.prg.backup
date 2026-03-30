@@ -1,0 +1,474 @@
+'-------------------------------------------------------------------------------------------------------------------------------
+' Foreground program, TCP Server on #202, port = 57020
+' Handles: Motor control, Move commands, Custom functions
+'-------------------------------------------------------------------------------------------------------------------------------
+
+Global String g_RobotType$
+
+Function main
+
+	String Cmd$, Para_1$, Para_2$, Para_3$, Para_4$, Para_5$, Para_6$, Para_7$, Para_8$, Para_9$, Para_10$, Para_11$, Para_12$, Para_13$, Para_14$, Para_15$
+
+
+
+
+	OnErr GoTo eHandler
+	ShowMsg("Foreground program started.")
+
+	Do
+		'SetNet #202, "127.0.0.1", 50001, CRLF, NONE, 0
+		OpenNet #202 As Server
+		ShowMsg("Wait for Connect to #202")
+		WaitNet #202
+		ShowMsg("#202 connected!")
+
+' Command format: Cmd,Para1,Para2,...,Para15
+Do_Run:
+		Do
+			Input #202, Cmd$, Para_1$, Para_2$, Para_3$, Para_4$, Para_5$, Para_6$, Para_7$, Para_8$, Para_9$, Para_10$, Para_11$, Para_12$, Para_13$, Para_14$, Para_15$
+			Print Time$, ": ", "[202]Received: ", Cmd$, ",", Para_1$, ",", Para_2$, ",", Para_3$, ",", Para_4$, ",", Para_5$, ",", Para_6$, ",", Para_7$, ",", Para_8$, ",", Para_9$, ",", Para_10$, ",", Para_11$, ",", Para_12$, ",", Para_13$, ",", Para_14$, ",", Para_15$
+			Select Cmd$
+				Case "Set_Motor_ON"
+					Set_Motor_ON
+				Case "Set_Motor_OFF"
+					Set_Motor_OFF
+				Case "Get_Tool"
+					Get_Tool
+				Case "Set_Tool"
+					Set_Tool(Para_1$)
+				Case "Get_Speed"
+					Get_Speed
+			   	Case "Set_PTP_Speed"
+			   		Set_PTP_Speed(Para_1$, Para_2$, Para_3$)
+			   	Case "Set_CP_Linear_Speed"
+			   		Set_CP_Linear_Speed(Para_1$, Para_2$, Para_3$)
+			   	Case "Set_CP_Rotation_Speed"
+			   		Set_CP_Rotation_Speed(Para_1$, Para_2$, Para_3$)
+			   	Case "Set_SpeedFactor"
+			   		Set_SpeedFactor(Para_1$)
+			   	Case "Set_Move_Speed"
+			   		Set_Move_Speed(Para_1$, Para_2$, Para_3$, Para_4$, Para_5$, Para_6$)
+			   	Case "Move_Joint"
+			   		Move_Joint(Para_1$, Para_2$, Para_3$, Para_4$, Para_5$, Para_6$)
+			   	Case "Move_Point"
+			   		Move_Point(Para_1$, Para_2$, Para_3$, Para_4$, Para_5$, Para_6$, Para_7$, Para_8$, Para_9$, Para_10$, Para_11$, Para_12$, Para_13$)
+			   	Case "Move_PointN"
+			   		Move_PointN(Para_1$, Para_2$, Para_3$, Para_4$, Para_5$, Para_6$, Para_7$, Para_8$)
+			   	Case "Customize"
+			   		Customize
+			   	Case "TestMsg"
+			   		Print #202, "TestMsg,202,OK"
+			   	Case "testpcbput_A"
+			   		testpcbput_A
+			   		Print #202, "testpcbput_A,1"
+			   	Case "testpcbback_A"
+			   		testpcbback_A
+			   		Print #202, "testpcbback_A,1"
+			   	Case "testpcbput_B"
+			   		testpcbput_B
+			   		Print #202, "testpcbput_B,1"
+			   	Case "testpcbback_B"
+			   		testpcbback_B
+			   		Print #202, "testpcbback_B,1"
+			   	Case "Close_Main_Program"
+			   		GoTo Do_Func_End
+			    Default
+					Print #202, Cmd$, ",202,NG"
+			Send
+		Loop
+	Loop
+		' Error handler
+		eHandler:
+			ShowMsg("[202]Error occured:")
+			ShowErrorMsg
+			Print #202, "EPSON Robot Error Message:", Err, ",", ErrMsg$(Err)
+			GoTo Do_Run
+
+Do_Func_End:
+Fend
+
+'-------------------------------------------------------------------------------------------------------------------------------
+' Initialize robot settings
+'-------------------------------------------------------------------------------------------------------------------------------
+Function Initialize_Robot
+	Reset
+	Power High
+	Tool 0
+Fend
+
+'-------------------------------------------------------------------------------------------------------------------------------
+' Set PTP Speed, Accel, Decel
+' TX: Set_PTP_Speed,75,1,1
+' RX: Set_PTP_Speed,75,1,1
+'-------------------------------------------------------------------------------------------------------------------------------
+Function Set_PTP_Speed(Speed$ As String, Accel$ As String, Decel$ As String)
+		Speed Val(Speed$)
+		Accel Val(Accel$), Val(Decel$)
+	Print #202, "Set_PTP_Speed,", Speed$, ",", Accel$, ",", Decel$
+Fend
+
+'-------------------------------------------------------------------------------------------------------------------------------
+' Set CP Linear Speed
+' TX: Set_CP_Linear_Speed,75,1,1
+' RX: Set_CP_Linear_Speed,75,1,1
+'-------------------------------------------------------------------------------------------------------------------------------
+Function Set_CP_Linear_Speed(SpeedS$ As String, AccelS$ As String, DecelS$ As String)
+		SpeedS Val(SpeedS$)
+		AccelS Val(AccelS$), Val(DecelS$)
+	Print #202, "Set_CP_Linear_Speed,", SpeedS$, ",", AccelS$, ",", DecelS$
+Fend
+
+'-------------------------------------------------------------------------------------------------------------------------------
+' Set CP Rotation Speed
+' TX: Set_CP_Rotation_Speed,75,1,1
+' RX: Set_CP_Rotation_Speed,75,1,1
+'-------------------------------------------------------------------------------------------------------------------------------
+Function Set_CP_Rotation_Speed(SpeedR$ As String, AccelR$ As String, DecelR$ As String)
+		SpeedR Val(SpeedR$)
+		AccelR Val(AccelR$), Val(DecelR$)
+	Print #202, "Set_CP_Rotation_Speed,", SpeedR$, ",", AccelR$, ",", DecelR$
+Fend
+
+'-------------------------------------------------------------------------------------------------------------------------------
+' Set Speed Factor (percentage)
+' TX: Set_SpeedFactor,75
+' RX: Set_SpeedFactor,75
+'-------------------------------------------------------------------------------------------------------------------------------
+Function Set_SpeedFactor(SpeedFactor$ As String)
+		SpeedFactor Val(SpeedFactor$)
+	Print #202, "Set_SpeedFactor,", SpeedFactor$
+Fend
+
+'-------------------------------------------------------------------------------------------------------------------------------
+' Set Tool number
+' TX: Set_Tool,0
+' RX: Set_Tool,0
+'-------------------------------------------------------------------------------------------------------------------------------
+Function Set_Tool(Tool$ As String)
+		Tool Val(Tool$)
+	Print #202, "Set_Tool,", Tool$
+Fend
+
+'-------------------------------------------------------------------------------------------------------------------------------
+' Move to joint angles J1~J6
+' TX: Move_Joint,10.1,20.2,30.3,40.4,50.5,60.6
+' RX: Move_Joint,10.1,20.2,30.3,40.4,50.5,60.6,1
+'-------------------------------------------------------------------------------------------------------------------------------
+Function Move_Joint(J1$ As String, J2$ As String, J3$ As String, J4$ As String, J5$ As String, J6$ As String)
+	If (g_RobotType$ = "Four_Axis") Then
+		Go AglToPls(Val(J1$), Val(J2$), Val(J3$), Val(J4$))
+	Else
+		Go AglToPls(Val(J1$), Val(J2$), Val(J3$), Val(J4$), Val(J5$), Val(J6$))
+	EndIf
+
+	Print "Execute: ", "Move_Joint,", J1$, ",", J2$, ",", J3$, ",", J4$, ",", J5$, ",", J6$, " finished."
+	Print #202, "Move_Joint", ",", J1$, ",", J2$, ",", J3$, ",", J4$, ",", J5$, ",", J6$, ",1"
+	Exit Function
+	eHandler:
+		Print #202, "Move_Joint", ",", J1$, ",", J2$, ",", J3$, ",", J4$, ",", J5$, ",", J6$, ",0"
+Fend
+
+'-------------------------------------------------------------------------------------------------------------------------------
+' Move to cartesian position
+' TX: Move_Point,Go,50,50,50,30,0,0,R,A,NF,0,0,0
+' RX: Move_Point,Go,50,50,50,30,0,0,R,A,NF,0,0,0,1
+'-------------------------------------------------------------------------------------------------------------------------------
+Function Move_Point(Type$ As String, CX$ As String, CY$ As String, CZ$ As String, CU$ As String, CV$ As String, CW$ As String, Hand$ As String, Elbow$ As String, Wrist$ As String, J1Flag$ As String, J4Flag$ As String, J6Flag$ As String)
+	String Direction$
+	Direction$ = Hand$ + Elbow$ + Wrist$
+
+	If (g_RobotType$ = "Four_Axis") Then
+		Select Type$
+			Case "MoveL"
+				If Hand$ = "L" Then
+					Move XY(Val(CX$), Val(CY$), Val(CZ$), Val(CU$)) /L
+				Else
+					Move XY(Val(CX$), Val(CY$), Val(CZ$), Val(CU$)) /R
+				EndIf
+			Case "MoveJ"
+				If Hand$ = "L" Then
+					Go XY(Val(CX$), Val(CY$), Val(CZ$), Val(CU$)) /L
+				Else
+					Go XY(Val(CX$), Val(CY$), Val(CZ$), Val(CU$)) /R
+				EndIf
+			Case "Go"
+				Go XY(Val(CX$), Val(CY$), Val(CZ$), Val(CU$))
+			Default
+				GoTo eHandler
+		Send
+	Else
+		Select Type$
+			Case "MoveL"
+				Select Direction$
+					Case "RANF"
+						Move XY(Val(CX$), Val(CY$), Val(CZ$), Val(CU$), Val(CV$), Val(CW$)) /R /A /NF /J1F(Val(J1Flag$)) /J4F(Val(J4Flag$)) /J6F(Val(J6Flag$))
+					Case "LANF"
+						Move XY(Val(CX$), Val(CY$), Val(CZ$), Val(CU$), Val(CV$), Val(CW$)) /L /A /NF /J1F(Val(J1Flag$)) /J4F(Val(J4Flag$)) /J6F(Val(J6Flag$))
+					Case "RBNF"
+						Move XY(Val(CX$), Val(CY$), Val(CZ$), Val(CU$), Val(CV$), Val(CW$)) /R /B /NF /J1F(Val(J1Flag$)) /J4F(Val(J4Flag$)) /J6F(Val(J6Flag$))
+					Case "LBNF"
+						Move XY(Val(CX$), Val(CY$), Val(CZ$), Val(CU$), Val(CV$), Val(CW$)) /L /B /NF /J1F(Val(J1Flag$)) /J4F(Val(J4Flag$)) /J6F(Val(J6Flag$))
+					Case "RAF"
+						Move XY(Val(CX$), Val(CY$), Val(CZ$), Val(CU$), Val(CV$), Val(CW$)) /R /A /F /J1F(Val(J1Flag$)) /J4F(Val(J4Flag$)) /J6F(Val(J6Flag$))
+					Case "LAF"
+						Move XY(Val(CX$), Val(CY$), Val(CZ$), Val(CU$), Val(CV$), Val(CW$)) /L /A /F /J1F(Val(J1Flag$)) /J4F(Val(J4Flag$)) /J6F(Val(J6Flag$))
+					Case "RBF"
+						Move XY(Val(CX$), Val(CY$), Val(CZ$), Val(CU$), Val(CV$), Val(CW$)) /R /B /F /J1F(Val(J1Flag$)) /J4F(Val(J4Flag$)) /J6F(Val(J6Flag$))
+					Case "LBF"
+						Move XY(Val(CX$), Val(CY$), Val(CZ$), Val(CU$), Val(CV$), Val(CW$)) /L /B /F /J1F(Val(J1Flag$)) /J4F(Val(J4Flag$)) /J6F(Val(J6Flag$))
+					Default
+						GoTo eHandler
+				Send
+
+			Case "MoveJ"
+				Select Direction$
+					Case "RANF"
+						Go XY(Val(CX$), Val(CY$), Val(CZ$), Val(CU$), Val(CV$), Val(CW$)) /R /A /NF /J1F(Val(J1Flag$)) /J4F(Val(J4Flag$)) /J6F(Val(J6Flag$))
+					Case "LANF"
+						Go XY(Val(CX$), Val(CY$), Val(CZ$), Val(CU$), Val(CV$), Val(CW$)) /L /A /NF /J1F(Val(J1Flag$)) /J4F(Val(J4Flag$)) /J6F(Val(J6Flag$))
+					Case "RBNF"
+						Go XY(Val(CX$), Val(CY$), Val(CZ$), Val(CU$), Val(CV$), Val(CW$)) /R /B /NF /J1F(Val(J1Flag$)) /J4F(Val(J4Flag$)) /J6F(Val(J6Flag$))
+					Case "LBNF"
+						Go XY(Val(CX$), Val(CY$), Val(CZ$), Val(CU$), Val(CV$), Val(CW$)) /L /B /NF /J1F(Val(J1Flag$)) /J4F(Val(J4Flag$)) /J6F(Val(J6Flag$))
+					Case "RAF"
+						Go XY(Val(CX$), Val(CY$), Val(CZ$), Val(CU$), Val(CV$), Val(CW$)) /R /A /F /J1F(Val(J1Flag$)) /J4F(Val(J4Flag$)) /J6F(Val(J6Flag$))
+					Case "LAF"
+						Go XY(Val(CX$), Val(CY$), Val(CZ$), Val(CU$), Val(CV$), Val(CW$)) /L /A /F /J1F(Val(J1Flag$)) /J4F(Val(J4Flag$)) /J6F(Val(J6Flag$))
+					Case "RBF"
+						Go XY(Val(CX$), Val(CY$), Val(CZ$), Val(CU$), Val(CV$), Val(CW$)) /R /B /F /J1F(Val(J1Flag$)) /J4F(Val(J4Flag$)) /J6F(Val(J6Flag$))
+					Case "LBF"
+						Go XY(Val(CX$), Val(CY$), Val(CZ$), Val(CU$), Val(CV$), Val(CW$)) /L /B /F /J1F(Val(J1Flag$)) /J4F(Val(J4Flag$)) /J6F(Val(J6Flag$))
+					Default
+						GoTo eHandler
+				Send
+
+			Case "Go"
+				Go XY(Val(CX$), Val(CY$), Val(CZ$), Val(CU$), Val(CV$), Val(CW$))
+
+			Default
+				GoTo eHandler
+		Send
+	EndIf
+	Print "Execute: ", "Move_Point,", Type$, ",", CX$, ",", CY$, ",", CZ$, ",", CU$, ",", CV$, ",", CW$, ",", Hand$, ",", Elbow$, ",", Wrist$, ",", J1Flag$, ",", J4Flag$, ",", J6Flag$, " finished."
+	Print #202, "Move_Point,", Type$, ",", CX$, ",", CY$, ",", CZ$, ",", CU$, ",", CV$, ",", CW$, ",", Hand$, ",", Elbow$, ",", Wrist$, ",", J1Flag$, ",", J4Flag$, ",", J6Flag$, ",1"
+	Exit Function
+	eHandler:
+		Print #202, "Move_Point,", Type$, ",", CX$, ",", CY$, ",", CZ$, ",", CU$, ",", CV$, ",", CW$, ",", Hand$, ",", Elbow$, ",", Wrist$, ",", J1Flag$, ",", J4Flag$, ",", J6Flag$, ",0"
+Fend
+
+'-------------------------------------------------------------------------------------------------------------------------------
+' Move to named point with offset
+' TX: Move_PointN,P1,Go,0,0,0,0,0,0
+' RX: Move_PointN,P1,Go,0,0,0,0,0,0,1
+'-------------------------------------------------------------------------------------------------------------------------------
+Function Move_PointN(Number$ As String, Type$ As String, Offset_CX$ As String, Offset_CY$ As String, Offset_CZ$ As String, Offset_CU$ As String, Offset_CV$ As String, Offset_CW$ As String)
+	If (g_RobotType$ = "Four_Axis") Then
+		Select Type$
+			Case "MoveL"
+				Move P(Val(Number$)) + XY(Val(Offset_CX$), Val(Offset_CY$), Val(Offset_CZ$), Val(Offset_CU$))
+			Case "MoveJ"
+				Go P(Val(Number$)) + XY(Val(Offset_CX$), Val(Offset_CY$), Val(Offset_CZ$), Val(Offset_CU$))
+			Case "Go"
+				Go P(Val(Number$)) + XY(Val(Offset_CX$), Val(Offset_CY$), Val(Offset_CZ$), Val(Offset_CU$))
+			Case "Jump"
+				Jump P(Val(Number$)) + XY(Val(Offset_CX$), Val(Offset_CY$), Val(Offset_CZ$), Val(Offset_CU$))
+			Default
+				GoTo eHandler
+		Send
+	Else
+		Select Type$
+			Case "MoveL"
+				Move P(Val(Number$)) + XY(Val(Offset_CX$), Val(Offset_CY$), Val(Offset_CZ$), Val(Offset_CU$), Val(Offset_CV$), Val(Offset_CW$))
+			Case "MoveJ"
+				Go P(Val(Number$)) + XY(Val(Offset_CX$), Val(Offset_CY$), Val(Offset_CZ$), Val(Offset_CU$), Val(Offset_CV$), Val(Offset_CW$))
+			Case "Go"
+				Go P(Val(Number$)) + XY(Val(Offset_CX$), Val(Offset_CY$), Val(Offset_CZ$), Val(Offset_CU$), Val(Offset_CV$), Val(Offset_CW$))
+			Case "Jump"
+				Jump P(Val(Number$)) + XY(Val(Offset_CX$), Val(Offset_CY$), Val(Offset_CZ$), Val(Offset_CU$), Val(Offset_CV$), Val(Offset_CW$))
+			Default
+				GoTo eHandler
+		Send
+	EndIf
+
+	Print "Execute: ", "Move_PointN(", Number$, ") finished."
+	Print #202, "Move_PointN,", Number$, ",", Type$, ",", Offset_CX$, ",", Offset_CY$, ",", Offset_CZ$, ",", Offset_CU$, ",", Offset_CV$, ",", Offset_CW$, ",1"
+	Exit Function
+	eHandler:
+		Print #202, "Move_PointN,", Number$, ",", Type$, ",", Offset_CX$, ",", Offset_CY$, ",", Offset_CZ$, ",", Offset_CU$, ",", Offset_CV$, ",", Offset_CW$, ",0"
+Fend
+
+'-------------------------------------------------------------------------------------------------------------------------------
+' Get current Tool number
+' TX: Get_Tool
+' RX: Get_Tool,2
+'-------------------------------------------------------------------------------------------------------------------------------
+Function Get_Tool
+	Print #202, "Get_Tool,", Tool
+Fend
+
+'-------------------------------------------------------------------------------------------------------------------------------
+' Get current Speed Factor
+' TX: Get_Speed
+' RX: Get_Speed,75
+'-------------------------------------------------------------------------------------------------------------------------------
+Function Get_Speed
+	Print #202, "Get_Speed,", SpeedFactor
+Fend
+
+'-------------------------------------------------------------------------------------------------------------------------------
+' Set all move speeds
+' TX: Set_Move_Speed,50,100,1000,5000,2000,25000
+' RX: Set_Move_Speed,50,100,1000,5000,2000,25000
+'-------------------------------------------------------------------------------------------------------------------------------
+Function Set_Move_Speed(Speed$ As String, Accel$ As String, SpeedR$ As String, AccelR$ As String, SpeedS$ As String, AccelS$ As String)
+	Speed Val(Speed$)
+	Accel Val(Accel$), Val(Accel$)
+	SpeedR Val(SpeedR$)
+	AccelR Val(AccelR$), Val(AccelR$)
+	SpeedS Val(SpeedS$)
+	AccelS Val(AccelS$), Val(AccelS$)
+	Print #202, "Set_Move_Speed,", Speed$, ",", Accel$, ",", SpeedR$, ",", AccelR$, ",", SpeedS$, ",", AccelS$
+Fend
+
+'-------------------------------------------------------------------------------------------------------------------------------
+' Motor ON
+' TX: Set_Motor_ON
+' RX: Set_Motor_ON,1
+'-------------------------------------------------------------------------------------------------------------------------------
+Function Set_Motor_ON
+	Motor On
+	Wait 0.2
+	Initialize_Robot
+	Print #202, "Set_Motor_ON,1"
+Fend
+
+'-------------------------------------------------------------------------------------------------------------------------------
+' Motor OFF
+' TX: Set_Motor_OFF
+' RX: Set_Motor_OFF,1
+'-------------------------------------------------------------------------------------------------------------------------------
+Function Set_Motor_OFF
+	Power Low
+	Wait 0.2
+	Motor Off
+	Print #202, "Set_Motor_OFF,1"
+Fend
+
+'-------------------------------------------------------------------------------------------------------------------------------
+' Custom function placeholder
+' TX: Customize
+' RX: Customize
+'-------------------------------------------------------------------------------------------------------------------------------
+Function Customize
+	ShowMsg("Customize Function")
+	Print #202, "Customize"
+Fend
+
+'-------------------------------------------------------------------------------------------------------------------------------
+' Note: ShowMsg and ShowErrorMsg are defined in Background.prg (shared across project)
+'-------------------------------------------------------------------------------------------------------------------------------
+
+'-------------------------------------------------------------------------------------------------------------------------------
+' Custom PCB test functions (require defined points: Home1, PutGoods_AZ, GetPCB, PutPCB, etc.)
+'-------------------------------------------------------------------------------------------------------------------------------
+Function testpcbput_A
+	Jump Home1
+	Jump PutGoods_AZ
+	Jump GetPCB
+	On 0
+	On 3
+	Wait 1
+    Jump PutPCB
+    Off 0
+    Off 3
+    Wait 0.5
+    On 2
+    On 5
+    Wait 1
+    On 7
+    Wait 1
+    Jump PutGoods_A
+	Wait 1
+	Off 7
+	On 6
+	Wait 0.5
+	Off 5
+	On 4
+	Jump Home1
+	Off 2
+	Off 4
+	Off 6
+Fend
+
+Function testpcbback_A
+	Jump Home1
+	Jump GetGoods_A
+	On 9
+	Wait 1
+	On 11
+	Wait 1.5
+	Jump PutGoods_D
+	Wait 1
+    Off 11
+    On 10
+    Wait 0.5
+    Off 9
+    On 8
+    Jump GetGoods_AZ
+    Jump Home1
+    Off 8
+    Off 10
+Fend
+
+Function testpcbput_B
+	Jump Home1
+	Jump PutGoods_AZ
+	Jump GetPCB
+	On 0
+	On 3
+	Wait 1
+    Jump PutPCB
+    Off 0
+    Off 3
+    Wait 0.5
+    On 2
+    On 5
+    Wait 1
+    On 7
+    Wait 1
+    Jump PutGoods_AZ
+    Jump Home1
+    Jump PutGoods_B
+	Wait 1
+	Off 7
+	On 6
+	Wait 1
+	Off 5
+	On 4
+	Jump Home1
+	Off 2
+	Off 4
+	Off 6
+Fend
+
+Function testpcbback_B
+	Jump Home1
+	Jump GetGoods_B
+	On 9
+	Wait 1
+	On 11
+	Wait 1.5
+	Jump Home1
+	Jump GetGoods_AZ
+	Jump PutGoods_D
+	Wait 1
+    Off 11
+    On 10
+    Wait 0.5
+    Off 9
+    On 8
+    Jump GetGoods_AZ
+    Jump Home1
+    Off 8
+    Off 10
+Fend

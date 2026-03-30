@@ -1,0 +1,218 @@
+ENVT0100,LM:2026/03/25 06:55:12:785,DS:0000003095,CS:12415,MA:CC-82-7F-9C-6B-2C,EI:           
+sActiveChild="¹B¦\x"
+bMdiMaximized=False
+nProgramFileCount=2
+ProgramFile1 {
+	sName="Background.prg"
+	bOpened=True
+	nWinState=1
+	Window {
+		nLeft=-7
+		nTop=2
+		nWidth=844
+		nHeight=871
+	}
+}
+ProgramFile2 {
+	sName="Foreground.prg"
+	bOpened=True
+	nWinState=0
+	Window {
+		nLeft=-9
+		nTop=54
+		nWidth=881
+		nHeight=554
+	}
+}
+nIncludeFileCount=0
+nPointFileCount=1
+PointFile1 {
+	sName="robot1.pts"
+	bOpened=False
+	nWinState=0
+	Window {
+		nLeft=26
+		nTop=86
+		nWidth=1571
+		nHeight=811
+	}
+}
+nForceFileCount=0
+sActiveWindow="main.prg"
+CmdWindow {
+	bOpened=False
+	Window {
+		nLeft=0
+		nTop=0
+		nWidth=510
+		nHeight=266
+	}
+	nWinState=0
+}
+RunWindow {
+	bOpened=True
+	Window {
+		nLeft=888
+		nTop=149
+		nWidth=682
+		nHeight=383
+	}
+	nWinState=0
+	nNumOfDisplays=1
+	nSplitterDistance=334
+	Display1 {
+		nCamera=0
+		sSequences="1"
+	}
+	Display2 {
+		nCamera=0
+		sSequences="1"
+	}
+	Display3 {
+		nCamera=0
+		sSequences="1"
+	}
+	Display4 {
+		nCamera=0
+		sSequences="1"
+	}
+	Display5 {
+		nCamera=0
+		sSequences="1"
+	}
+	Display6 {
+		nCamera=0
+		sSequences="1"
+	}
+}
+IOLabelEditor {
+	bOpened=False
+	Window {
+		nLeft=0
+		nTop=0
+		nWidth=1324
+		nHeight=558
+	}
+	nWinState=0
+}
+IOMonitor {
+	bOpened=False
+	Window {
+		nLeft=1028
+		nTop=76
+		nWidth=777
+		nHeight=415
+	}
+}
+Simulator {
+	bOpened=False
+	Window {
+		nLeft=409
+		nTop=42
+		nWidth=1312
+		nHeight=480
+	}
+}
+TaskMgr {
+	bOpened=False
+	Window {
+		nLeft=0
+		nTop=0
+		nWidth=0
+		nHeight=0
+	}
+}
+Macros {
+	bOpened=False
+	Window {
+		nLeft=716
+		nTop=326
+		nWidth=488
+		nHeight=429
+	}
+}
+RobotMgr {
+	bOpened=False
+	Window {
+		nLeft=-9
+		nTop=-44
+		nWidth=702
+		nHeight=486
+	}
+}
+UserErrorEditor {
+	bOpened=False
+	Window {
+		nLeft=0
+		nTop=0
+		nWidth=0
+		nHeight=0
+	}
+	nWinState=0
+}
+VisionGuide {
+	bOpened=False
+	Window {
+		nLeft=0
+		nTop=0
+		nWidth=0
+		nHeight=0
+	}
+	nWinState=0
+	bShowFlowChart=True
+	nSplitterDistance1=0
+	nSplitterDistance2=0
+	nSplitterDistance3=0
+	nSplitterDistance4=0
+	nSplitterDistance5=0
+}
+ForceGuide {
+	bOpened=False
+	Window {
+		nLeft=0
+		nTop=0
+		nWidth=0
+		nHeight=0
+	}
+	nWinState=0
+	bShowFlowChart=True
+	nSplitterDistance1=0
+	nSplitterDistance2=0
+	nSplitterDistance3=0
+	nSplitterDistance4=0
+	nSplitterDistance5=0
+	nSelectedTab=0
+}
+GUIBuilder {
+	bOpened=False
+	Window {
+		nLeft=0
+		nTop=0
+		nWidth=870
+		nHeight=577
+	}
+	nWinState=0
+	nSplitterDistance1=607
+	nSplitterDistance2=312
+	nSplitterDistance3=134
+	nSplitterDistance4=441
+}
+ProjectExplorer {
+	bProgramsOpened=True
+	bIncludesOpened=False
+	bLabelsOpened=True
+	bMacrosOpened=True
+	bFunctionsOpened=True
+	bVisionOpened=False
+	bVisionSequencesOpened=False
+	bVisionCalibsOpened=False
+	bGUIBOpened=True
+	bGUIBFormsOpened=False
+	bRobotPointsOpened=True
+	bCommonPointsOpened=False
+	bForcesOpened=True
+	bCommonForcesOpened=False
+	bRobotsOpened1=True
+	bForceGuideOpened=True
+	bForceSequencesOpened=False
+}

@@ -1,0 +1,326 @@
+# 24BJ8 M1258 PCBA 組裝機 — AI 專案參考文檔
+# 創建日期: 2025-09-02 (R-100)
+# 更新日期: 2026-02-02 (24BJ8 改版)
+# 目的: 提供AI助理完整的專案理解，避免重複探索
+
+===============================================================================
+專案概述 | PROJECT OVERVIEW
+===============================================================================
+
+專案名稱: 24BJ8 M1258 PCBA Assembly Machine (PCBA 組裝機)
+專案基底: 從 R-100 工業自動化系統清理而來
+專案性質: .NET 8.0 WPF 應用程式，Clean Architecture 架構
+主要語言: C#
+
+主要設備:
+1. Epson Robot 手臂 (SCARA，RC70 控制器，RCAPINet.dll)
+2. Keyence PLC (KV-C64XA 輸入 / KV-C64TC 輸出)
+3. 鎖螺絲機 (A/B 兩站，透過 PLC 通訊)
+4. 熱鉚機 (溫控器 + 下壓氣缸)
+5. 視覺檢測系統 (上方燈光 + 相機)
+6. NG 搬運滑台 (X/Z 軸氣缸 + 夾爪)
+7. BBU 工具監控 (保留，跨專案共用)
+
+工站流程:
+進料 → 鎖螺絲站 → 熱鉚站 → 視覺檢測站 → 出料 (OK) / NG搬運 (NG)
+
+===============================================================================
+系統架構 | SYSTEM ARCHITECTURE
+===============================================================================
+
+C# 應用程式架構 (Clean Architecture):
+├── src/
+│   ├── IndustrialAutomation.Domain/           # 領域層
+│   ├── IndustrialAutomation.Application/      # 應用層（介面 + 主流程）
+│   ├── IndustrialAutomation.Infrastructure/   # 基礎設施層（實作 + PLC通訊）
+│   ├── IndustrialAutomation.InterfaceAdapters/ # 介面適配器層（ViewModel）
+│   ├── IndustrialAutomation.Presentation/     # 呈現層 (WPF UI)
+│   └── IndustrialAutomation.Startup/          # 啟動專案 (DI 註冊)
+├── tests/                                     # 測試
+├── docs/                                      # 設計文件
+├── BBU/                                       # BBU 工具文檔（保留）
+└── ai-starter/                                # AI 協作模板
+
+硬體系統架構:
+┌─────────────────┐    TCP/IP     ┌──────────────────┐
+│ C# UI Application│ ←─────────→ │ Epson RC70 Robot  │
+│                  │  RCAPINet    │                   │
+└─────────────────┘              └──────────────────┘
+         │                                │
+         │ TCP (EM Register)              │ Robot IO (IN00-12, OUT00-11)
+         ▼                                ▼
+┌─────────────────┐              ┌──────────────────┐
+│ Keyence PLC     │              │ 末端工具          │
+│ 192.168.10.102  │              │ 吸嘴/夾爪1/夾爪2  │
+│ Port 8501       │              └──────────────────┘
+└─────────────────┘
+         │
+         │ IO Control
+         ▼
+┌──────────────────────────────────────────┐
+│ 鎖螺絲站 │ 熱鉚站 │ 視覺站 │ NG搬運 │ 軌道 │
+└──────────────────────────────────────────┘
+
+===============================================================================
+PLC IO 映射 | PLC IO MAPPING
+===============================================================================
+
+**輸入（96 個 IN，6 EM words × 16 bits）：**
+
+| EM 地址 | 對應 R 地址 | 區域 |
+|---------|-----------|------|
+| EM5000  | R000-R015 | 鎖螺絲區（緊急停止/安全門/PCBA有料/緩衝/頂升/出料） |
+| EM5001  | R100-R115 | 安全模組回饋 + NG搬運（X/Z軸/夾爪感測） + 鎖螺絲NG |
+| EM5002  | R200-R215 | 熱鉚區（緩衝/頂升/出料/溫控警報/下壓氣缸） |
+| EM5003  | R300-R315 | 底層軌道 + 視覺區前段（緩衝/頂升/出料/NG感測） |
+| EM5004  | R400-R415 | 視覺區後段 + 鎖螺絲通訊（A/B就緒/完成/警報） |
+| EM5005  | R500-R515 | 鎖螺絲治具1/2（有料/側推/下壓感測） |
+
+**輸出（64 個 OUT，4 EM words × 16 bits）：**
+
+| EM 地址 | 對應 R 地址 | 區域 |
+|---------|-----------|------|
+| EM5100  | R3000-R3015 | 蜂鳴器/燈號 + 視覺燈 + 鎖螺絲區氣缸電磁閥 |
+| EM5101  | R3100-R3115 | 安全模組復歸 + 熱鉚加熱 + NG搬運氣缸電磁閥 |
+| EM5102  | R3200-R3215 | 熱鉚區氣缸電磁閥 + 鎖螺絲治具1/2電磁閥 |
+| EM5103  | R3300-R3315 | 底層軌道 + 視覺區氣缸電磁閥 + 鎖螺絲A/B控制 |
+
+**Robot IO（透過 IEpsonRobotController API）：**
+
+輸入（13 個 IN00-IN12）：
+- IN00: 吸嘴真空感測器
+- IN01-02: 吸嘴下壓氣缸上/下感測
+- IN03: 夾爪1有料
+- IN04-05: 夾爪1下壓氣缸上/下感測
+- IN06-07: 夾爪氣缸1開/關感測
+- IN08: 夾爪2有料
+- IN09-10: 夾爪2下壓氣缸上/下感測
+- IN11-12: 夾爪氣缸2開/關感測
+
+輸出（12 個 OUT00-OUT11）：
+- OUT00-01: 吸嘴真空/破真空
+- OUT02-03: 吸嘴下壓氣缸上/下電磁閥
+- OUT04-05: 夾爪1下壓氣缸上/下電磁閥
+- OUT06-07: 夾爪氣缸1開/關電磁閥
+- OUT08-09: 夾爪2下壓氣缸上/下電磁閥
+- OUT10-11: 夾爪氣缸2開/關電磁閥
+
+===============================================================================
+自動流程架構 | AUTO PROCESS ARCHITECTURE
+===============================================================================
+
+**設計原則：**
+1. 主流程（MainProcessService.cs）一個檔案看完整機流程
+2. 每一行只做一件事：呼叫 service 方法 or 判斷結果
+3. 失敗跳副流程：await _errorHandler.HandleAsync(ErrorCode.Exxxx)
+4. 錯誤以代碼顯示，恢復動作封裝在副流程
+
+**主流程模式：**
+```
+做動作 → await _xxxStation.XxxAsync(ct)
+檢查結果 → if (!await _xxxStation.CheckXxxAsync(ct))
+失敗跳副流程 → await _errorHandler.HandleAsync(ErrorCode.Exxxx, ct)
+```
+
+**副流程模式：**
+```
+HandleAsync(ErrorCode) →
+  1. 顯示錯誤代碼到 UI：[E1001] 鎖螺絲站-緩衝擋料氣缸未到位
+  2. 依 ErrorCategory 執行封裝的恢復動作
+  3. 回到主流程繼續
+```
+
+**錯誤代碼編號規則：**
+```
+E{站號}{序號}
+  1xxx = 鎖螺絲站
+  2xxx = 熱鉚站
+  3xxx = 視覺檢測站
+  4xxx = NG 搬運
+  5xxx = Robot 手臂
+  6xxx = 底層軌道/輸送
+  9xxx = 系統安全（安全門、急停、通訊）
+```
+
+**錯誤分類與恢復策略：**
+| ErrorCategory       | 恢復方式 |
+|--------------------|---------|
+| CylinderTimeout    | 重試 3 次 → 報警停機等人員復歸 |
+| VacuumError        | 關閉真空 → 確認無料 → 等人員確認 |
+| ScrewDriverError   | 停止鎖螺絲 → 等人員處理 |
+| TempControllerAlarm| 等溫控恢復 → 等人員處理 |
+| VisionNg           | 記錄 NG → 走 NG 搬運（不停機） |
+| NgHandlingError    | 等人員處理 |
+| CommLost           | 重連 5 次 → 報警停機 |
+| SafetyDoor         | 等關門 + 安全模組復歸 |
+| EmergencyStop      | 全輸出關閉 → 等復歸 |
+
+===============================================================================
+檔案結構（待實作） | FILE STRUCTURE (TO BE IMPLEMENTED)
+===============================================================================
+
+Application/
+├── Interfaces/
+│   ├── IScrewStationService.cs      鎖螺絲站介面
+│   ├── IHotRivetStationService.cs   熱鉚站介面
+│   ├── IVisionStationService.cs     視覺檢測站介面
+│   ├── INgHandlingService.cs        NG搬運介面
+│   ├── IRobotService.cs             Robot手臂介面
+│   ├── IConveyorService.cs          軌道輸送介面
+│   ├── IErrorHandlerService.cs      錯誤處理介面
+│   └── IErrorDisplayService.cs      錯誤顯示介面
+├── Services/
+│   └── MainProcessService.cs        ★ 主流程
+└── Models/
+    ├── ErrorCode.cs                 錯誤代碼 enum（37個）
+    ├── ErrorCategory.cs             錯誤分類 enum（9種）
+    ├── ErrorInfo.cs                 錯誤資訊 record
+    ├── ErrorCodeMap.cs              錯誤代碼對照表
+    └── InspectResult.cs             視覺檢測結果
+
+Infrastructure/
+├── Services/
+│   ├── ErrorHandlerService.cs       ★ 副流程（錯誤恢復）
+│   ├── ScrewStationService.cs       鎖螺絲站實作（PLC IO）
+│   ├── HotRivetStationService.cs    熱鉚站實作（PLC IO）
+│   ├── VisionStationService.cs      視覺站實作（PLC IO + 視覺通訊）
+│   ├── NgHandlingService.cs         NG搬運實作（PLC IO）
+│   ├── RobotService.cs              Robot封裝（IEpsonRobotController）
+│   └── ConveyorService.cs           軌道輸送實作（PLC IO）
+└── Controllers/
+    └── SimplePlcController.cs       PLC TCP通訊（已有）
+
+===============================================================================
+已有的關鍵檔案 | EXISTING KEY FILES
+===============================================================================
+
+**PLC 通訊：**
+- Infrastructure/Controllers/SimplePlcController.cs
+  - TCP 連線 192.168.10.102:8501
+  - WriteEmWordAsync(address, value) — 寫入 EM 暫存器
+  - ReadEmWordAsync(address) — 讀取 EM 暫存器
+  - ReadEmWordHexStringAsync(address) — 讀取十六進制字串
+
+**Robot 控制介面：**
+- Application/Interfaces/IEpsonRobotController.cs
+  - ConnectAsync / DisconnectAsync
+  - SetOutputAsync(port, value) — 設定 Robot IO 輸出
+  - GetInputAsync(port) — 讀取 Robot IO 輸入（回傳 ActionResult<bool>）
+  - MoveToPositionAsync / HomeAsync / MotorOnAsync / MotorOffAsync
+
+**IO 控制 UI：**
+- InterfaceAdapters/ViewModels/IoControlPageViewModel.cs
+  - 96 個 PLC 輸入指示器（InputIndicators）
+  - 64 個 PLC 輸出按鈕（OutputButtons）
+  - 13 個 Robot 輸入指示器（RobotInputIndicators）
+  - 12 個 Robot 輸出按鈕（RobotOutputButtons）
+  - 500ms 輪詢讀取 IO 狀態
+  - SetOutputAsync(outNumber, value) — 公開方法供外部呼叫
+  - GetInputAsync(inNumber) — 公開方法供外部呼叫
+
+**已有的 Application Services：**
+- RobotConnectionService.cs — 高階 Robot 連線管理
+- SafetyMonitorService.cs — 安全互鎖監控（IO 地址待更新）
+- ErrorCodeService.cs — 錯誤代碼查詢（待填入 24BJ8 代碼）
+- AppSettingsService.cs — 使用者設定儲存
+- ServiceLocator.cs — 服務定位器
+
+**已有的 Infrastructure Services：**
+- MotionHelper.cs — 工作流動作執行器
+- DeviceSettingsService.cs — 設備連線設定（IP/Port 待更新）
+- PointSyncService.cs — RC70 點位同步
+- WindowService.cs — RC70 視窗管理
+- BbuService.cs / BbuXlsxReader.cs — BBU 工具服務
+
+===============================================================================
+依賴關係 | DEPENDENCY FLOW
+===============================================================================
+
+MainProcessService（主流程）
+    │
+    ├── IScrewStationService ← ScrewStationService ← SimplePlcController
+    ├── IHotRivetStationService ← HotRivetStationService ← SimplePlcController
+    ├── IVisionStationService ← VisionStationService ← SimplePlcController
+    ├── INgHandlingService ← NgHandlingService ← SimplePlcController
+    ├── IRobotService ← RobotService ← IEpsonRobotController
+    ├── IConveyorService ← ConveyorService ← SimplePlcController
+    └── IErrorHandlerService ← ErrorHandlerService
+                                    │
+                                    ├── ErrorCodeMap（查錯誤代碼）
+                                    ├── IErrorDisplayService（顯示到UI）
+                                    └── 各站 Service（執行恢復動作）
+
+重要：主流程只依賴介面（Application層），不知道 PLC EM 地址、Robot API 等實作細節。
+
+===============================================================================
+ActionResult<T> 模式 | ACTIONRESULT PATTERN
+===============================================================================
+
+專案使用 ActionResult<T> 回傳模式：
+- result.IsSuccess — 是否成功
+- result.Data — 回傳資料（不是 .Value）
+- result.Message — 錯誤訊息
+
+⚠️ 注意：不要用 result.Value，要用 result.Data
+
+===============================================================================
+專案依賴 | PROJECT DEPENDENCIES
+===============================================================================
+
+- .NET 8.0 SDK (net8.0-windows)
+- CommunityToolkit.Mvvm 8.2.2 (MVVM：ObservableObject, ObservableProperty, RelayCommand)
+- Microsoft.Extensions.Logging.Abstractions 8.0.0
+- System.IO.Ports 8.0.1
+- RCAPINet.dll (Epson RC70 API，位於 libs/)
+
+建置命令:
+- dotnet build src/IndustrialAutomation.Startup/
+- dotnet run --project src/IndustrialAutomation.Startup/
+
+===============================================================================
+清理記錄 | CLEANUP LOG (from R-100 to 24BJ8)
+===============================================================================
+
+Phase 1: 刪除 27 個 R-100 專屬檔案
+Phase 2: SimplePlcController 從 InterfaceAdapters 移到 Infrastructure
+Phase 3: 清除 7 個保留檔案中的 R-100 內容
+Phase 4: IO UI 定義完成（96 IN + 64 OUT + 13 Robot IN + 12 Robot OUT，全中文名稱）
+Phase 5: 自動流程架構設計完成（主流程 + 副流程 + 錯誤代碼表）
+
+詳細設計文件: docs/24BJ8_自動流程架構設計.md
+清理計畫文件: CLEANUP_PLAN_24BJ8.md
+
+===============================================================================
+待處理事項 | TODO
+===============================================================================
+
+1. [ ] 實作 MainProcessService.cs（主流程）
+2. [ ] 實作 ErrorHandlerService.cs（副流程）
+3. [ ] 實作各站 Service Interface + Implementation
+4. [ ] 實作 ErrorCode enum + ErrorCodeMap
+5. [ ] 更新 DeviceSettingsService.cs IP/Port（待確認 24BJ8 值）
+6. [ ] 更新 SafetyMonitorService.cs IO 地址（對應 24BJ8 安全信號）
+7. [ ] 更新 ErrorCodeService.cs（填入 24BJ8 錯誤代碼）
+8. [ ] DI 註冊新的 Service（Program.cs）
+9. [ ] （可選）專案更名 R-100 → 24BJ8
+
+===============================================================================
+AI 助理使用指南 | AI ASSISTANT USAGE GUIDE
+===============================================================================
+
+1. 首先閱讀此文檔了解 24BJ8 專案全貌
+2. IO 問題 → 查 IoControlPageViewModel.cs 的 IO 名稱和 EM 地址
+3. 流程問題 → 查 docs/24BJ8_自動流程架構設計.md
+4. Robot API → 查 IEpsonRobotController.cs，用 .Data 不用 .Value
+5. PLC 通訊 → 查 SimplePlcController.cs
+6. 錯誤代碼 → E{站號}{序號}，查 ErrorCodeMap
+
+禁止行為:
+- 不要引入新框架/大型套件
+- 不要一次改一堆檔案「順便整理」
+- 不要改安全邏輯不說明
+- 不要假設使用者意圖，主動確認
+
+===============================================================================
+最後更新: 2026-02-02 (24BJ8 自動流程架構設計完成)
+===============================================================================

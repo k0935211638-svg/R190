@@ -1,0 +1,25 @@
+RC70 TCP命令測試列表
+===================
+
+測試這些不同的命令格式，看RC70哪一個會正確執行autoscrew函數：
+
+1. Call autoscrew
+2. Xqt autoscrew  
+3. autoscrew
+4. robotaction,autoscrew,,,,,,,
+5. rb,autoscrew,,,,,,,
+6. Execute autoscrew
+7. Run autoscrew
+8. Start autoscrew
+
+從log看到RC70使用的命令格式：
+- RAW DATA:rp,,,,,,,
+- PARSED: Cmd=rp P1= P2= MX= MY= MZ= MU= HP=
+
+這表示RC70期望的命令格式可能是：
+命令,參數1,參數2,MX,MY,MZ,MU,HP
+
+所以autoscrew可能需要用類似格式：
+- autoscrew,,,,,,,
+- rb,autoscrew,,,,,,
+- robotaction,autoscrew,,,,,,

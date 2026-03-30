@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IndustrialAutomation.Domain\IndustrialAutomation.Domain.csproj" />
+    <ProjectReference Include="..\IndustrialAutomation.Application\IndustrialAutomation.Application.csproj" />
+    <ProjectReference Include="..\IndustrialAutomation.Infrastructure\IndustrialAutomation.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.2.2" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="8.0.0" />
+    <PackageReference Include="System.IO.Ports" Version="8.0.1" />
+  </ItemGroup>
+
+</Project>
